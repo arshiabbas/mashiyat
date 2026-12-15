@@ -3,56 +3,56 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mir Mashiyat Abbas &amp; Anushe Zainab | Royal Wedding Celebrations</title>
-
-  <!-- Google Fonts: Cinzel, Cormorant Garamond, Amiri (Arabic Calligraphy), Plus Jakarta Sans -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cinzel:wght@400;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <title>Royal Wedding of Mir Mashiyat Abbas &amp; Anushe Zainab — Alipur &amp; Narsipura</title>
+  <meta name="description" content="Official Wedding Invitation of Mir Mashiyat Abbas &amp; Anushe Zainab. Celebrations in Alipur and Narsipura, Karnataka." />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Font Awesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
 
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            emeraldRoyal: {
-              950: '#04140e',
-              900: '#072218',
-              800: '#0c3526',
-              700: '#134e38',
+            ivory: {
+              DEFAULT: '#FBF8F1',
+              warm: '#F5EFE4',
+              sand: '#EFE6D5',
+              card: '#FFFDF9',
             },
-            burgundyRoyal: {
-              950: '#1e050b',
-              900: '#350a14',
-              800: '#4f101f',
-              700: '#6e182c',
+            gold: {
+              light: '#DFC286',
+              DEFAULT: '#B58938',
+              dark: '#8C6520',
+              muted: '#C8A96E',
             },
-            antiqueGold: {
-              100: '#fbf5e6',
-              200: '#f3e2b8',
-              300: '#e6c67e',
-              400: '#d4af37',
-              500: '#b88f22',
-              600: '#926f16',
+            crimson: {
+              DEFAULT: '#7B1E26',
+              deep: '#591218',
+              soft: '#9E2B35',
             },
-            ivoryCream: '#fcf9f2',
+            ink: {
+              DEFAULT: '#2B2118',
+              muted: '#6E5D4F',
+              light: '#8F7E6F',
+            }
           },
           fontFamily: {
-            cinzel: ['Cinzel', 'serif'],
-            cormorant: ['Cormorant Garamond', 'serif'],
-            amiri: ['Amiri', 'serif'],
-            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            display: ['"Cinzel Decorative"', 'serif'],
+            serif: ['"Cinzel"', 'serif'],
+            editorial: ['"Cormorant Garamond"', 'serif'],
+            arabic: ['"Amiri"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
           },
           boxShadow: {
-            goldGlow: '0 0 35px rgba(212, 175, 55, 0.25)',
-            goldSeal: '0 10px 30px rgba(146, 111, 22, 0.55), inset 0 2px 6px rgba(255, 245, 210, 0.6)',
-            royalCard: '0 25px 60px -15px rgba(0, 0, 0, 0.65)',
+            'royal': '0 20px 50px -15px rgba(140, 101, 32, 0.14)',
+            'card': '0 10px 30px -8px rgba(43, 33, 24, 0.07)',
+            'gold-glow': '0 0 25px rgba(181, 137, 56, 0.25)',
           }
         }
       }
@@ -60,1293 +60,1078 @@
   </script>
 
   <style>
-    /* ==========================================================================
-       ROYAL HERITAGE CUSTOM STYLES & ANIMATIONS
-       ========================================================================== */
     :root {
-      --gold-light: #f3e2b8;
-      --gold-mid: #d4af37;
-      --gold-dark: #926f16;
-      --emerald-deep: #04140e;
-      --burgundy-deep: #24070e;
+      --bg-ivory: #FBF8F1;
+      --bg-warm: #F5EFE4;
+      --bg-sand: #EFE6D5;
+      --gold-primary: #B58938;
+      --gold-dark: #8C6520;
+      --gold-light: #DFC286;
+      --crimson: #7B1E26;
+      --ink: #2B2118;
     }
 
     body {
-      background-color: #04140e;
-      color: #fcf9f2;
+      background-color: var(--bg-ivory);
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', sans-serif;
       overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at 15% 15%, rgba(223, 194, 134, 0.22) 0%, transparent 45%),
+        radial-gradient(circle at 85% 35%, rgba(223, 194, 134, 0.18) 0%, transparent 50%),
+        radial-gradient(circle at 50% 80%, rgba(239, 230, 213, 0.65) 0%, transparent 60%);
     }
 
-    /* Metallic Gold Foil Text Gradient */
+    /* Subtle Islamic geometric filigree watermark pattern */
+    .arabesque-bg {
+      background-image: url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23B58938' stroke-opacity='0.08' stroke-width='1'%3E%3Cpath d='M60 0L74.14 25.86L100 20L94.14 45.86L120 60L94.14 74.14L100 100L74.14 94.14L60 120L45.86 94.14L20 100L25.86 74.14L0 60L25.86 45.86L20 20L45.86 25.86Z'/%3E%3Ccircle cx='60' cy='60' r='22'/%3E%3Ccircle cx='60' cy='60' r='8'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    /* Burnished Gold Foil Text */
     .gold-foil-text {
-      background: linear-gradient(
-        135deg,
-        #f5e3b3 0%,
-        #d4af37 30%,
-        #fff3cc 50%,
-        #b88f22 75%,
-        #f3e2b8 100%
-      );
-      background-size: 200% auto;
+      background: linear-gradient(135deg, #7D5817 0%, #B58938 35%, #DFC286 52%, #9C7227 75%, #6B4910 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
-      animation: goldShimmer 6s linear infinite;
+      background-clip: text;
     }
 
-    @keyframes goldShimmer {
-      0% { background-position: 0% center; }
-      100% { background-position: 200% center; }
+    /* Mughal Arch Container */
+    .mughal-arch {
+      border-radius: 9999px 9999px 24px 24px;
+      border: 1.5px solid rgba(181, 137, 56, 0.45);
+      background: linear-gradient(180deg, #FFFDF9 0%, #F7F1E5 100%);
+      box-shadow:
+        0 20px 50px -15px rgba(140, 101, 32, 0.14),
+        inset 0 0 0 6px #FFFDF9,
+        inset 0 0 0 7px rgba(181, 137, 56, 0.25);
     }
 
-    /* Subtle Islamic Geometric Lattice Overlay */
-    .islamic-pattern-bg {
-      background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23d4af37' stroke-width='0.6' stroke-opacity='0.11'%3E%3Cpath d='M40 0 L52 28 L80 40 L52 52 L40 80 L28 52 L0 40 L28 28 Z'/%3E%3Ccircle cx='40' cy='40' r='16'/%3E%3Cpath d='M0 0 L80 80 M80 0 L0 80' stroke-opacity='0.05'/%3E%3C/g%3E%3C/svg%3E");
-    }
-
-    /* Ornate Gold Frame Border */
-    .royal-frame {
+    /* Double-line Royal Card */
+    .royal-card {
+      background: linear-gradient(180deg, #FFFDF9 0%, #FAF5EC 100%);
+      border: 1px solid rgba(181, 137, 56, 0.35);
+      box-shadow: 0 12px 32px -10px rgba(43, 33, 24, 0.08);
       position: relative;
-      border: 1px solid rgba(212, 175, 55, 0.35);
-      box-shadow: inset 0 0 0 6px rgba(4, 20, 14, 0.85), inset 0 0 0 7px rgba(212, 175, 55, 0.22);
     }
-
-    /* Floating Gold Dust Particles */
-    .particle {
+    .royal-card::after {
+      content: '';
       position: absolute;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(255, 243, 204, 0.9) 0%, rgba(212, 175, 55, 0) 70%);
+      inset: 6px;
+      border: 1px solid rgba(181, 137, 56, 0.18);
+      border-radius: inherit;
       pointer-events: none;
-      animation: floatUp linear infinite;
     }
 
-    @keyframes floatUp {
-      0% {
-        transform: translateY(100vh) scale(0.5);
-        opacity: 0;
-      }
-      20% { opacity: 0.75; }
-      80% { opacity: 0.55; }
-      100% {
-        transform: translateY(-10vh) scale(1.2);
-        opacity: 0;
-      }
+    /* Frosted Ivory Glass Pill Nav */
+    .glass-nav {
+      background: rgba(251, 248, 241, 0.86);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(181, 137, 56, 0.32);
+      box-shadow: 0 8px 30px rgba(43, 33, 24, 0.07);
     }
 
-    /* Interactive Scroll / Pull-to-Reveal Card Mechanics */
+    /* Pull-to-Reveal Scroll */
     .scroll-parchment {
       max-height: 0;
       opacity: 0;
       overflow: hidden;
-      transform: translateY(-14px) scaleY(0.95);
-      transform-origin: top center;
-      transition: max-height 1.1s cubic-bezier(0.22, 1, 0.36, 1),
-                  opacity 0.85s ease,
-                  transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+      transition: max-height 0.9s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.6s ease, padding 0.6s ease;
     }
-
-    .scroll-parchment.is-open {
-      max-height: 1200px;
+    .scroll-parchment.open {
+      max-height: 680px;
       opacity: 1;
-      transform: translateY(0) scaleY(1);
-    }
-
-    .wax-seal-btn {
-      transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.35s ease;
-    }
-    .wax-seal-btn:hover {
-      transform: scale(1.07);
-    }
-    .wax-seal-btn:active {
-      transform: scale(0.96);
+      padding-top: 2rem;
+      padding-bottom: 2rem;
     }
 
     /* Tassel Sway Animation */
-    @keyframes tasselSway {
+    @keyframes sway {
       0%, 100% { transform: rotate(-2.5deg); }
       50% { transform: rotate(2.5deg); }
     }
     .tassel-sway {
       transform-origin: top center;
-      animation: tasselSway 3.2s ease-in-out infinite;
+      animation: sway 3.4s ease-in-out infinite;
     }
 
-    /* Glassmorphism Nav */
-    .glass-nav {
-      background: rgba(4, 20, 14, 0.82);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+    /* Wax Seal Stamp */
+    .wax-seal {
+      background: radial-gradient(circle at 32% 30%, #A32A34 0%, #7B1E26 58%, #4F0E14 100%);
+      box-shadow:
+        0 10px 24px rgba(123, 30, 38, 0.35),
+        inset 0 2px 4px rgba(255, 225, 225, 0.35),
+        inset 0 -3px 6px rgba(35, 5, 8, 0.6);
+      border: 2px solid #C8A96E;
+      transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.35s ease;
+    }
+    .wax-seal:hover {
+      transform: scale(1.07);
+      box-shadow: 0 14px 30px rgba(123, 30, 38, 0.45), 0 0 20px rgba(181, 137, 56, 0.35);
     }
 
-    /* Custom Scrollbar */
-    ::-webkit-scrollbar {
-      width: 8px;
+    /* Envelope Flap Reveal */
+    .invitation-body {
+      display: none;
+      animation: fadeUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
     }
-    ::-webkit-scrollbar-track {
-      background: #04140e;
+    .invitation-body.revealed {
+      display: block;
     }
-    ::-webkit-scrollbar-thumb {
-      background: linear-gradient(180deg, #926f16, #d4af37);
-      border-radius: 4px;
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Equalizer Bars for Audio Pill */
+    @keyframes eqBar {
+      0%, 100% { height: 4px; }
+      50% { height: 14px; }
+    }
+    .eq-playing .bar-1 { animation: eqBar 0.75s ease-in-out infinite; }
+    .eq-playing .bar-2 { animation: eqBar 0.55s ease-in-out infinite 0.15s; }
+    .eq-playing .bar-3 { animation: eqBar 0.85s ease-in-out infinite 0.3s; }
+
+    /* Reveal on Scroll */
+    .reveal-section {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    .reveal-section.visible {
+      opacity: 1;
+      transform: translateY(0);
     }
   </style>
 </head>
-<body class="font-sans antialiased selection:bg-antiqueGold-400 selection:text-emeraldRoyal-950">
+<body class="arabesque-bg antialiased selection:bg-gold/20 selection:text-crimson">
 
-  <!-- ==========================================================================
-       CONFIGURATION SCRIPT (EDIT DATES, TIMES & HALL NAMES HERE EASILY)
-       ========================================================================== -->
-  <script>
-    /**
-     * WEDDING CONFIGURATION
-     * Update the dates, times, or specific hall/villa names below and the entire
-     * page (countdowns, event cards, and invitation scroll) will update automatically.
-     */
-    const WEDDING_CONFIG = {
-      groomName: "Mir Mashiyat Abbas",
-      groomArabic: "مير مشيت عباس",
-      groomParents: "Mir Sabith Raza & Abbasi Banu",
+  <!-- Hidden YouTube Audio Container (Plays 1:05 to 3:00 seamlessly) -->
+  <div id="yt-audio-wrapper" class="fixed -left-[9999px] -top-[9999px] w-[200px] h-[200px] overflow-hidden pointer-events-none opacity-0" aria-hidden="true">
+    <div id="yt-player"></div>
+  </div>
 
-      brideName: "Anushe Zainab",
-      brideArabic: "أنوشه زينب",
-      brideParents: "Mir Abbas & Naseema",
-
-      // ISO Date Strings for Live Countdowns (YYYY-MM-DDTHH:MM:SS+05:30 for IST)
-      // Update these exact dates when finalized!
-      haldiISO: "2027-01-08T11:00:00+05:30",
-      shukranaISO: "2027-01-09T19:30:00+05:30",
-      nikahISO: "2027-01-10T12:30:00+05:30",
-
-      events: [
-        {
-          id: "haldi",
-          number: "01",
-          badge: "Pre-Wedding Festivity",
-          title: "Haldi Ceremony",
-          arabicTitle: "رسمِ ہلدی",
-          city: "Alipur, Karnataka",
-          venueName: "Family Residence & Courtyard, Alipur",
-          dateDisplay: "Friday, January 8, 2027", // Update exact date here
-          timeDisplay: "11:00 AM IST Onwards (Followed by Traditional Lunch)",
-          themeAccent: "Marigold & Antique Gold",
-          dressCode: "Traditional Yellow, Mustard & Ivory Ethnic Attire",
-          description: "An intimate, joyous morning filled with marigold blooms, blessings from elders, and traditional festivities as we celebrate the beginning of the wedding ceremonies in Alipur.",
-          mapQuery: "https://www.google.com/maps/search/?api=1&query=Alipur,+Karnataka,+India"
-        },
-        {
-          id: "shukrana",
-          number: "02",
-          badge: "Evening of Gratitude",
-          title: "Mehfil-e-Shukrana",
-          arabicTitle: "محفلِ شکرانہ",
-          city: "Alipur, Karnataka",
-          venueName: "Grand Celebration Grounds, Alipur",
-          dateDisplay: "Saturday, January 9, 2027", // Update exact date here
-          timeDisplay: "7:30 PM IST Onwards (Followed by Royal Dinner)",
-          themeAccent: "Deep Burgundy & Emerald Gold",
-          dressCode: "Royal Sherwani, Bandhgala & Embroidered Festive Wear",
-          description: "A soulful evening of gratitude, poetic recitations, and devotional Qawwali melodies under the stars in Alipur, uniting family, elders, and dear friends in thanksgiving.",
-          mapQuery: "https://www.google.com/maps/search/?api=1&query=Alipur,+Karnataka,+India"
-        },
-        {
-          id: "nikah",
-          number: "03",
-          badge: "The Sacred Union",
-          title: "Nikah-e-Mubarak & Banquet",
-          arabicTitle: "نکاحِ مبارک",
-          city: "Narsipura, Karnataka",
-          venueName: "Royal Wedding Venue, Narsipura",
-          dateDisplay: "Sunday, January 10, 2027", // Update exact date here
-          timeDisplay: "12:30 PM IST Nikah Ceremony & Grand Feast",
-          themeAccent: "Imperial Emerald & Gold Foil",
-          dressCode: "Formal Traditional & Wedding Couture",
-          description: "With the blessings of Almighty Allah (SWT) and our beloved parents, Mir Mashiyat Abbas and Anushe Zainab unite in the sacred bond of Nikah in Narsipura, Karnataka.",
-          mapQuery: "https://www.google.com/maps/search/?api=1&query=Narsipura,+Karnataka,+India"
-        }
-      ]
-    };
-  </script>
-
-  <!-- ==========================================================================
-       1. STICKY GLASSMORPHISM NAVIGATION BAR
-       ========================================================================== -->
-  <header class="fixed top-0 inset-x-0 z-50 glass-nav transition-all duration-300">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-16 sm:h-20">
-        <!-- Royal Monogram Logo -->
-        <a href="#home" class="flex items-center gap-3 group">
-          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-full border border-antiqueGold-400/70 bg-emeraldRoyal-900/90 flex items-center justify-center shadow-goldGlow group-hover:scale-105 transition-transform">
-            <span class="font-cinzel font-bold text-sm sm:text-base tracking-wider gold-foil-text">M&amp;A</span>
-          </div>
-          <div class="hidden sm:block">
-            <p class="font-cinzel text-xs tracking-[0.25em] text-antiqueGold-300 uppercase">Royal Wedding</p>
-            <p class="font-cormorant italic text-sm text-ivoryCream/85">Alipur &bull; Narsipura</p>
-          </div>
-        </a>
-
-        <!-- Desktop Navigation Links -->
-        <nav class="hidden md:flex items-center space-x-7 text-xs font-cinzel tracking-[0.18em] uppercase text-ivoryCream/85">
-          <a href="#home" class="hover:text-antiqueGold-300 transition-colors py-2">Home</a>
-          <a href="#blessings" class="hover:text-antiqueGold-300 transition-colors py-2">Families</a>
-          <a href="#invitation-scroll" class="hover:text-antiqueGold-300 transition-colors py-2">Invitation</a>
-          <a href="#events" class="hover:text-antiqueGold-300 transition-colors py-2">Events</a>
-          <a href="#journey" class="hover:text-antiqueGold-300 transition-colors py-2">Journey &amp; Stay</a>
-          <a href="#rsvp" class="px-4 py-2 rounded-full border border-antiqueGold-400/70 bg-antiqueGold-400/15 text-antiqueGold-200 hover:bg-antiqueGold-400 hover:text-emeraldRoyal-950 transition-all font-semibold">
-            RSVP
-          </a>
-        </nav>
-
-        <!-- Right Controls: Ambient Audio Toggle & Mobile Menu Button -->
-        <div class="flex items-center gap-2 sm:gap-3">
-          <!-- Ambient Qawwali / Sitar Harmonic Audio Synthesizer Toggle -->
-          <button
-            id="audioToggleBtn"
-            type="button"
-            aria-label="Toggle Ambient Royal Music"
-            class="flex items-center gap-2 px-3 py-2 rounded-full border border-antiqueGold-400/40 bg-emeraldRoyal-900/80 hover:border-antiqueGold-400 text-antiqueGold-200 text-xs transition-all cursor-pointer"
-          >
-            <i id="audioIcon" class="fa-solid fa-volume-xmark text-antiqueGold-400"></i>
-            <span id="audioLabel" class="hidden sm:inline font-cinzel tracking-wider text-[11px]">Ambient</span>
-          </button>
-
-          <!-- Mobile Menu Toggle -->
-          <button
-            id="mobileMenuBtn"
-            type="button"
-            aria-label="Open Navigation Menu"
-            class="md:hidden p-2.5 rounded-lg border border-antiqueGold-400/30 text-antiqueGold-300 hover:bg-emeraldRoyal-900"
-          >
-            <i class="fa-solid fa-bars text-base"></i>
-          </button>
-        </div>
-      </div>
-    </div>
-
-    <!-- Mobile Dropdown Navigation -->
-    <div id="mobileMenu" class="hidden md:hidden bg-emeraldRoyal-950/95 border-t border-antiqueGold-400/20 px-6 py-5 space-y-3">
-      <a href="#home" class="mobile-nav-link block py-2 font-cinzel text-xs tracking-[0.2em] uppercase text-ivoryCream hover:text-antiqueGold-300">Home</a>
-      <a href="#blessings" class="mobile-nav-link block py-2 font-cinzel text-xs tracking-[0.2em] uppercase text-ivoryCream hover:text-antiqueGold-300">Families &amp; Blessings</a>
-      <a href="#invitation-scroll" class="mobile-nav-link block py-2 font-cinzel text-xs tracking-[0.2em] uppercase text-ivoryCream hover:text-antiqueGold-300">Nikah Invitation Card</a>
-      <a href="#events" class="mobile-nav-link block py-2 font-cinzel text-xs tracking-[0.2em] uppercase text-ivoryCream hover:text-antiqueGold-300">Celebration Events</a>
-      <a href="#journey" class="mobile-nav-link block py-2 font-cinzel text-xs tracking-[0.2em] uppercase text-ivoryCream hover:text-antiqueGold-300">Journey &amp; Travel</a>
-      <a href="#rsvp" class="mobile-nav-link block mt-2 text-center py-3 rounded-full bg-gradient-to-r from-antiqueGold-500 to-antiqueGold-400 text-emeraldRoyal-950 font-cinzel font-bold text-xs tracking-[0.2em] uppercase">Confirm RSVP</a>
-    </div>
+  <!-- Floating Top Pill Navigation (rasakina.com style) -->
+  <header class="fixed top-4 inset-x-0 z-50 px-4 flex justify-center">
+    <nav class="glass-nav rounded-full px-4 sm:px-7 py-2.5 flex items-center gap-3 sm:gap-6 text-xs sm:text-sm font-medium text-ink">
+      <a href="#home" class="hover:text-gold-dark transition-colors">Home</a>
+      <a href="#countdown" class="hover:text-gold-dark transition-colors">Countdown</a>
+      <a href="#events" class="hover:text-gold-dark transition-colors">Events</a>
+      <a href="#couple" class="hover:text-gold-dark transition-colors">Couple</a>
+      <a href="#invitation" class="hover:text-gold-dark transition-colors">Invitation</a>
+      <a href="#venues" class="hover:text-gold-dark transition-colors">Venues</a>
+      <a href="#rsvp" class="hidden md:inline-block hover:text-gold-dark transition-colors">RSVP</a>
+      <span class="h-4 w-px bg-gold/30"></span>
+      <button id="navAudioBtn" type="button" aria-label="Toggle wedding recitation audio" class="flex items-center gap-1.5 text-gold-dark hover:text-crimson transition-colors font-semibold">
+        <span id="navAudioIcon">🔇</span>
+        <span class="hidden sm:inline" id="navAudioLabel">Sound</span>
+      </button>
+    </nav>
   </header>
 
-  <!-- ==========================================================================
-       2. HERO SECTION (ROYAL EMERALD, BURGUNDY & GOLD FOIL)
-       ========================================================================== -->
-  <section id="home" class="relative min-h-screen flex items-center justify-center pt-24 pb-16 px-4 sm:px-6 overflow-hidden islamic-pattern-bg">
-    <!-- Radial Royal Gradient Backdrop -->
-    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_rgba(53,10,20,0.65)_0%,_rgba(7,34,24,0.88)_55%,_#04140e_100%)] pointer-events-none"></div>
+  <!-- Floating Bottom-Right Sound Pill (rasakina.com signature control) -->
+  <div class="fixed bottom-5 right-5 z-50 flex flex-col items-end gap-2">
+    <div id="audioToast" class="hidden bg-ivory-card border border-gold/40 text-ink text-xs px-3.5 py-2 rounded-xl shadow-royal max-w-[240px] text-right">
+      <p class="font-semibold text-gold-dark">Ali Kay Sath Hai Zahra Ki Shadi</p>
+      <p class="text-[11px] text-ink-muted">Mir Hasan Mir • Playing 1:05 – 3:00</p>
+    </div>
+    <button id="floatingSoundPill" type="button" class="glass-nav rounded-full px-4 py-2.5 flex items-center gap-2.5 text-xs font-semibold text-ink hover:border-gold transition-all shadow-royal group">
+      <div id="eqVisualizer" class="flex items-end gap-0.5 h-3.5 w-3.5 justify-center">
+        <span class="bar-1 w-0.5 h-1 bg-gold-dark rounded-full"></span>
+        <span class="bar-2 w-0.5 h-1 bg-crimson rounded-full"></span>
+        <span class="bar-3 w-0.5 h-1 bg-gold-dark rounded-full"></span>
+      </div>
+      <span id="floatingSoundText">🔇 Tap for Sound</span>
+    </button>
+  </div>
 
-    <!-- Floating Gold Particles Container -->
-    <div id="particlesContainer" class="absolute inset-0 overflow-hidden pointer-events-none"></div>
-
-    <!-- Decorative Corner Islamic Arch SVG Frames -->
-    <svg class="hidden lg:block absolute top-24 left-8 w-36 h-36 text-antiqueGold-400/25 pointer-events-none" viewBox="0 0 120 120" fill="none">
-      <path d="M2 118V35C2 16.7746 16.7746 2 35 2H118" stroke="currentColor" stroke-width="1.5"/>
-      <path d="M12 118V42C12 25.4315 25.4315 12 42 12H118" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 4"/>
-      <circle cx="24" cy="24" r="5" stroke="currentColor" stroke-width="1"/>
-    </svg>
-    <svg class="hidden lg:block absolute top-24 right-8 w-36 h-36 text-antiqueGold-400/25 pointer-events-none rotate-90" viewBox="0 0 120 120" fill="none">
-      <path d="M2 118V35C2 16.7746 16.7746 2 35 2H118" stroke="currentColor" stroke-width="1.5"/>
-      <path d="M12 118V42C12 25.4315 25.4315 12 42 12H118" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 4"/>
-      <circle cx="24" cy="24" r="5" stroke="currentColor" stroke-width="1"/>
-    </svg>
-
-    <!-- Main Hero Content -->
-    <div class="relative z-10 max-w-4xl mx-auto text-center">
-      <!-- Bismillah Header -->
-      <p class="font-amiri text-2xl sm:text-3xl text-antiqueGold-300/95 tracking-wide mb-2">
+  <!-- HERO SECTION -->
+  <section id="home" class="relative pt-28 pb-16 sm:pt-36 sm:pb-24 px-4 overflow-hidden">
+    <!-- Decorative Top Ornamental Corner Flourishes -->
+    <div class="max-w-4xl mx-auto text-center">
+      <!-- Bismillah Calligraphy -->
+      <p class="font-arabic text-2xl sm:text-3xl text-gold-dark mb-2 tracking-wide" dir="rtl">
         بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
       </p>
-      <p class="font-cinzel text-[11px] sm:text-xs tracking-[0.32em] uppercase text-antiqueGold-200/75 mb-7">
-        In the Name of Allah, the Most Gracious, the Most Merciful
+      <p class="uppercase tracking-[0.28em] text-[11px] sm:text-xs text-ink-muted font-semibold mb-8">
+        ✦ Royal Wedding Celebrations ✦
       </p>
 
-      <!-- Quranic Verse Badge -->
-      <div class="inline-block px-6 py-4 rounded-2xl border border-antiqueGold-400/30 bg-emeraldRoyal-950/60 backdrop-blur-md shadow-goldGlow mb-8">
-        <p class="font-amiri text-2xl sm:text-4xl text-antiqueGold-200 mb-1 leading-relaxed">
-          وَخَلَقْنَاكُمْ أَزْوَاجًا
-        </p>
-        <p class="font-cormorant italic text-base sm:text-lg text-ivoryCream/90">
-          &ldquo;And We created you in pairs&rdquo; <span class="text-antiqueGold-400 text-xs not-italic font-cinzel ml-1">(Surah An-Naba 78:8)</span>
-        </p>
-      </div>
-
-      <!-- Royal Monogram Crest -->
-      <div class="flex items-center justify-center gap-4 mb-5">
-        <span class="h-[1px] w-12 sm:w-24 bg-gradient-to-r from-transparent to-antiqueGold-400"></span>
-        <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full border-2 border-antiqueGold-400/80 bg-gradient-to-b from-burgundyRoyal-900 to-emeraldRoyal-950 flex items-center justify-center shadow-goldGlow">
-          <span class="font-cinzel text-xl sm:text-2xl font-bold gold-foil-text tracking-widest">M &amp; A</span>
-        </div>
-        <span class="h-[1px] w-12 sm:w-24 bg-gradient-to-l from-transparent to-antiqueGold-400"></span>
-      </div>
-
-      <!-- Couple Names in Ornate Gold Typography -->
-      <h1 class="font-cinzel font-bold text-3xl sm:text-5xl md:text-6xl tracking-wide leading-tight gold-foil-text mb-3">
-        Mir Mashiyat Abbas
-        <span class="block font-cormorant italic font-normal text-2xl sm:text-3xl text-antiqueGold-200 my-1">&amp;</span>
-        Anushe Zainab
-      </h1>
-
-      <!-- Arabic Calligraphy Names -->
-      <p class="font-amiri text-2xl sm:text-3xl text-antiqueGold-300/90 mt-2 mb-4">
-        مير مشيت عباس &nbsp;❧&nbsp; أنوشه زينب
-      </p>
-
-      <!-- Subtitle -->
-      <p class="font-cormorant text-xl sm:text-2xl text-ivoryCream/90 tracking-wide max-w-2xl mx-auto mb-10">
-        Two Souls, One Celebration &mdash; <span class="text-antiqueGold-300 font-semibold">Alipur &amp; Narsipura, Karnataka</span>
-      </p>
-
-      <!-- Live Milestone Countdown Cards -->
-      <div class="max-w-3xl mx-auto">
-        <!-- Milestone Selector Pills -->
-        <div class="inline-flex flex-wrap justify-center gap-2 p-1.5 rounded-full bg-emeraldRoyal-950/80 border border-antiqueGold-400/30 mb-5">
-          <button type="button" data-target="nikah" class="countdown-tab active px-4 py-1.5 rounded-full font-cinzel text-[11px] tracking-widest uppercase transition-all bg-antiqueGold-400 text-emeraldRoyal-950 font-bold">
-            Nikah (Narsipura)
-          </button>
-          <button type="button" data-target="shukrana" class="countdown-tab px-4 py-1.5 rounded-full font-cinzel text-[11px] tracking-widest uppercase transition-all text-antiqueGold-200 hover:text-white">
-            Shukrana (Alipur)
-          </button>
-          <button type="button" data-target="haldi" class="countdown-tab px-4 py-1.5 rounded-full font-cinzel text-[11px] tracking-widest uppercase transition-all text-antiqueGold-200 hover:text-white">
-            Haldi (Alipur)
-          </button>
+      <!-- Mughal Arch Hero Frame -->
+      <div class="mughal-arch max-w-2xl mx-auto px-6 sm:px-14 pt-14 pb-12 sm:pt-20 sm:pb-16 relative">
+        <!-- Top Lotus / Finial Emblem -->
+        <div class="w-12 h-12 mx-auto mb-5 rounded-full bg-ivory-sand border border-gold/40 flex items-center justify-center text-gold-dark shadow-sm">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 2L14.8 8.5L22 9.2L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.2L9.2 8.5L12 2Z" />
+          </svg>
         </div>
 
-        <p id="countdownTitle" class="font-cinzel text-xs tracking-[0.25em] uppercase text-antiqueGold-300 mb-4">
-          Counting Down to Nikah-e-Mubarak &bull; Narsipura, Karnataka
+        <p class="font-editorial italic text-lg sm:text-xl text-ink-muted mb-3">
+          With the blessings of Allah (SWT) &amp; Ahlulbayt (AS)
         </p>
 
-        <!-- 4-Box Countdown Display -->
-        <div class="grid grid-cols-4 gap-2.5 sm:gap-5 max-w-xl mx-auto">
-          <div class="rounded-2xl border border-antiqueGold-400/35 bg-gradient-to-b from-emeraldRoyal-900/90 to-emeraldRoyal-950/95 p-3 sm:p-5 shadow-royalCard">
-            <span id="cd-days" class="block font-cinzel font-bold text-2xl sm:text-4xl gold-foil-text">00</span>
-            <span class="block font-cinzel text-[10px] sm:text-xs tracking-[0.2em] uppercase text-ivoryCream/70 mt-1">Days</span>
-          </div>
-          <div class="rounded-2xl border border-antiqueGold-400/35 bg-gradient-to-b from-emeraldRoyal-900/90 to-emeraldRoyal-950/95 p-3 sm:p-5 shadow-royalCard">
-            <span id="cd-hours" class="block font-cinzel font-bold text-2xl sm:text-4xl gold-foil-text">00</span>
-            <span class="block font-cinzel text-[10px] sm:text-xs tracking-[0.2em] uppercase text-ivoryCream/70 mt-1">Hours</span>
-          </div>
-          <div class="rounded-2xl border border-antiqueGold-400/35 bg-gradient-to-b from-emeraldRoyal-900/90 to-emeraldRoyal-950/95 p-3 sm:p-5 shadow-royalCard">
-            <span id="cd-mins" class="block font-cinzel font-bold text-2xl sm:text-4xl gold-foil-text">00</span>
-            <span class="block font-cinzel text-[10px] sm:text-xs tracking-[0.2em] uppercase text-ivoryCream/70 mt-1">Minutes</span>
-          </div>
-          <div class="rounded-2xl border border-antiqueGold-400/35 bg-gradient-to-b from-emeraldRoyal-900/90 to-emeraldRoyal-950/95 p-3 sm:p-5 shadow-royalCard">
-            <span id="cd-secs" class="block font-cinzel font-bold text-2xl sm:text-4xl gold-foil-text">00</span>
-            <span class="block font-cinzel text-[10px] sm:text-xs tracking-[0.2em] uppercase text-ivoryCream/70 mt-1">Seconds</span>
-          </div>
+        <!-- Couple Display Names -->
+        <h1 class="font-display text-3xl sm:text-5xl md:text-6xl font-bold gold-foil-text leading-tight tracking-wide">
+          Mir Mashiyat Abbas
+        </h1>
+
+        <div class="my-3 sm:my-4 flex items-center justify-center gap-4">
+          <span class="h-px w-12 sm:w-20 bg-gradient-to-r from-transparent to-gold"></span>
+          <span class="font-editorial italic text-2xl sm:text-3xl text-crimson font-semibold">&amp;</span>
+          <span class="h-px w-12 sm:w-20 bg-gradient-to-l from-transparent to-gold"></span>
         </div>
-      </div>
 
-      <!-- Hero CTA Buttons -->
-      <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
-        <a href="#invitation-scroll" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-gradient-to-r from-antiqueGold-500 via-antiqueGold-400 to-antiqueGold-300 text-emeraldRoyal-950 font-cinzel font-bold text-xs tracking-[0.2em] uppercase shadow-goldGlow hover:brightness-110 transition-all">
-          <i class="fa-solid fa-scroll mr-2"></i> Open Royal Invitation
-        </a>
-        <a href="#events" class="w-full sm:w-auto px-8 py-3.5 rounded-full border border-antiqueGold-400/60 bg-emeraldRoyal-950/60 text-antiqueGold-200 font-cinzel font-semibold text-xs tracking-[0.2em] uppercase hover:bg-antiqueGold-400/15 transition-all">
-          <i class="fa-regular fa-calendar-check mr-2"></i> View Schedule
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================================================
-       3. BLESSINGS & HOSTING FAMILIES SECTION
-       ========================================================================== -->
-  <section id="blessings" class="relative py-20 sm:py-28 px-4 sm:px-6 bg-gradient-to-b from-emeraldRoyal-950 via-burgundyRoyal-950/60 to-emeraldRoyal-950">
-    <div class="max-w-5xl mx-auto">
-      <!-- Section Heading -->
-      <div class="text-center mb-14">
-        <span class="font-cinzel text-xs tracking-[0.3em] uppercase text-antiqueGold-400">With Heavenly Blessings</span>
-        <h2 class="font-cinzel text-3xl sm:text-4xl md:text-5xl font-bold gold-foil-text mt-2">
-          Blessings &amp; Families
+        <h2 class="font-display text-3xl sm:text-5xl md:text-6xl font-bold gold-foil-text leading-tight tracking-wide">
+          Anushe Zainab
         </h2>
-        <div class="flex items-center justify-center gap-3 mt-4">
-          <span class="h-[1px] w-16 bg-antiqueGold-400/50"></span>
-          <i class="fa-solid fa-star-and-crescent text-antiqueGold-400 text-sm"></i>
-          <span class="h-[1px] w-16 bg-antiqueGold-400/50"></span>
-        </div>
-        <p class="font-cormorant italic text-xl sm:text-2xl text-ivoryCream/90 max-w-2xl mx-auto mt-6 leading-relaxed">
-          &ldquo;Cordially invite you and your family to grace the auspicious wedding celebrations of their beloved children.&rdquo;
+
+        <!-- Arabic Monogram / Couple Line -->
+        <p class="font-arabic text-2xl sm:text-3xl text-gold-dark mt-5" dir="rtl">
+          مير مشيت عباس و أنوشے زينب
         </p>
+
+        <!-- Quranic Verse -->
+        <div class="mt-8 pt-6 border-t border-gold/25 max-w-md mx-auto">
+          <p class="font-arabic text-xl sm:text-2xl text-ink mb-1" dir="rtl">
+            وَخَلَقْنَاكُمْ أَزْوَاجًا
+          </p>
+          <p class="font-editorial italic text-base sm:text-lg text-ink-muted">
+            “And We created you in pairs” — Surah An-Naba (78:8)
+          </p>
+        </div>
+
+        <!-- Two Cities Badge -->
+        <div class="mt-7 inline-flex items-center gap-2.5 px-5 py-2 rounded-full bg-ivory-sand/90 border border-gold/35 text-xs sm:text-sm font-serif tracking-wider text-ink">
+          <span class="text-crimson">❖</span>
+          <span>Alipur &amp; Narsipura • Karnataka, India</span>
+          <span class="text-crimson">❖</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-CARD MILESTONE COUNTDOWN STRIP (rasakina.com style) -->
+  <section id="countdown" class="py-12 sm:py-16 px-4 reveal-section">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-10">
+        <p class="uppercase tracking-[0.26em] text-xs font-semibold text-gold-dark mb-2">
+          ✦ Counting Down ✦
+        </p>
+        <h2 class="font-serif text-2xl sm:text-4xl font-semibold text-ink">
+          Two Towns, One Blessed Celebration
+        </h2>
       </div>
 
-      <!-- Groom & Bride Royal Cards -->
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
-        <!-- Groom Card -->
-        <div class="royal-frame rounded-3xl bg-gradient-to-br from-emeraldRoyal-900/90 via-emeraldRoyal-950 to-burgundyRoyal-950/70 p-8 sm:p-10 text-center shadow-royalCard flex flex-col justify-between">
-          <div>
-            <div class="w-14 h-14 mx-auto rounded-full border border-antiqueGold-400/50 bg-emeraldRoyal-950 flex items-center justify-center mb-5 shadow-goldGlow">
-              <span class="font-cinzel text-xs font-bold tracking-widest text-antiqueGold-300">GROOM</span>
-            </div>
-            <p class="font-amiri text-2xl text-antiqueGold-300 mb-1">مير مشيت عباس</p>
-            <h3 class="font-cinzel text-2xl sm:text-3xl font-bold gold-foil-text mb-3">
-              Mir Mashiyat Abbas
-            </h3>
-            <div class="w-12 h-[1px] bg-antiqueGold-400/40 mx-auto my-4"></div>
-            <p class="font-cinzel text-[11px] tracking-[0.22em] uppercase text-antiqueGold-300/80 mb-2">
-              Beloved Son of
-            </p>
-            <p class="font-cormorant text-2xl sm:text-[26px] font-semibold text-ivoryCream">
-              Mir Sabith Raza &amp; Abbasi Banu
-            </p>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Milestone 1: Haldi -->
+        <div class="royal-card rounded-2xl p-6 text-center transition-transform hover:-translate-y-1">
+          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-gold/15 text-gold-dark text-[11px] font-semibold uppercase tracking-wider mb-3">
+            <span>1</span> • <span>Up Next</span>
           </div>
-          <div class="mt-6 pt-4 border-t border-antiqueGold-400/15">
-            <span class="font-cinzel text-[11px] tracking-[0.2em] uppercase text-antiqueGold-200/75">
-              <i class="fa-solid fa-location-dot text-antiqueGold-400 mr-1.5"></i> Alipur &amp; Narsipura, Karnataka
-            </span>
+          <h3 class="font-serif text-xl font-bold text-ink mb-1">Haldi Ceremony</h3>
+          <p class="text-xs font-medium text-crimson mb-1">Alipur, Karnataka • India</p>
+          <p id="card1DateLabel" class="text-xs text-ink-muted mb-5">Friday, 15th January 2027</p>
+
+          <div class="grid grid-cols-4 gap-2 bg-ivory-warm rounded-xl p-3 border border-gold/20">
+            <div>
+              <span id="cd1-days" class="block font-serif text-lg sm:text-xl font-bold text-gold-dark">00</span>
+              <span class="text-[10px] uppercase tracking-wider text-ink-muted">Days</span>
+            </div>
+            <div>
+              <span id="cd1-hours" class="block font-serif text-lg sm:text-xl font-bold text-gold-dark">00</span>
+              <span class="text-[10px] uppercase tracking-wider text-ink-muted">Hours</span>
+            </div>
+            <div>
+              <span id="cd1-mins" class="block font-serif text-lg sm:text-xl font-bold text-gold-dark">00</span>
+              <span class="text-[10px] uppercase tracking-wider text-ink-muted">Mins</span>
+            </div>
+            <div>
+              <span id="cd1-secs" class="block font-serif text-lg sm:text-xl font-bold text-crimson">00</span>
+              <span class="text-[10px] uppercase tracking-wider text-ink-muted">Secs</span>
+            </div>
           </div>
         </div>
 
-        <!-- Bride Card -->
-        <div class="royal-frame rounded-3xl bg-gradient-to-bl from-burgundyRoyal-900/80 via-emeraldRoyal-950 to-emeraldRoyal-900/90 p-8 sm:p-10 text-center shadow-royalCard flex flex-col justify-between">
-          <div>
-            <div class="w-14 h-14 mx-auto rounded-full border border-antiqueGold-400/50 bg-burgundyRoyal-950 flex items-center justify-center mb-5 shadow-goldGlow">
-              <span class="font-cinzel text-xs font-bold tracking-widest text-antiqueGold-300">BRIDE</span>
-            </div>
-            <p class="font-amiri text-2xl text-antiqueGold-300 mb-1">أنوشه زينب</p>
-            <h3 class="font-cinzel text-2xl sm:text-3xl font-bold gold-foil-text mb-3">
-              Anushe Zainab
-            </h3>
-            <div class="w-12 h-[1px] bg-antiqueGold-400/40 mx-auto my-4"></div>
-            <p class="font-cinzel text-[11px] tracking-[0.22em] uppercase text-antiqueGold-300/80 mb-2">
-              Beloved Daughter of
-            </p>
-            <p class="font-cormorant text-2xl sm:text-[26px] font-semibold text-ivoryCream">
-              Mir Abbas &amp; Naseema
-            </p>
+        <!-- Milestone 2: Shukrana -->
+        <div class="royal-card rounded-2xl p-6 text-center transition-transform hover:-translate-y-1">
+          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-ivory-sand text-ink-muted text-[11px] font-semibold uppercase tracking-wider mb-3 border border-gold/25">
+            <span>2</span> • <span>Coming Soon</span>
           </div>
-          <div class="mt-6 pt-4 border-t border-antiqueGold-400/15">
-            <span class="font-cinzel text-[11px] tracking-[0.2em] uppercase text-antiqueGold-200/75">
-              <i class="fa-solid fa-heart text-antiqueGold-400 mr-1.5"></i> With Blessings of Elders &amp; Family
-            </span>
+          <h3 class="font-serif text-xl font-bold text-ink mb-1">Mehfil-e-Shukrana</h3>
+          <p class="text-xs font-medium text-crimson mb-1">Alipur, Karnataka • India</p>
+          <p id="card2DateLabel" class="text-xs text-ink-muted mb-5">Saturday, 16th January 2027</p>
+
+          <div class="grid grid-cols-4 gap-2 bg-ivory-warm rounded-xl p-3 border border-gold/20">
+            <div>
+              <span id="cd2-days" class="block font-serif text-lg sm:text-xl font-bold text-gold-dark">00</span>
+              <span class="text-[10px] uppercase tracking-wider text-ink-muted">Days</span>
+            </div>
+            <div>
+              <span id="cd2-hours" class="block font-serif text-lg sm:text-xl font-bold text-gold-dark">00</span>
+              <span class="text-[10px] uppercase tracking-wider text-ink-muted">Hours</span>
+            </div>
+            <div>
+              <span id="cd2-mins" class="block font-serif text-lg sm:text-xl font-bold text-gold-dark">00</span>
+              <span class="text-[10px] uppercase tracking-wider text-ink-muted">Mins</span>
+            </div>
+            <div>
+              <span id="cd2-secs" class="block font-serif text-lg sm:text-xl font-bold text-crimson">00</span>
+              <span class="text-[10px] uppercase tracking-wider text-ink-muted">Secs</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Milestone 3: Nikah-e-Mubarak -->
+        <div class="royal-card rounded-2xl p-6 text-center transition-transform hover:-translate-y-1 ring-1 ring-gold/40">
+          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-crimson/10 text-crimson text-[11px] font-semibold uppercase tracking-wider mb-3">
+            <span>3</span> • <span>Main Union</span>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-ink mb-1">Nikah-e-Mubarak</h3>
+          <p class="text-xs font-medium text-crimson mb-1">Narsipura, Karnataka • India</p>
+          <p id="card3DateLabel" class="text-xs text-ink-muted mb-5">Sunday, 17th January 2027</p>
+
+          <div class="grid grid-cols-4 gap-2 bg-ivory-warm rounded-xl p-3 border border-gold/20">
+            <div>
+              <span id="cd3-days" class="block font-serif text-lg sm:text-xl font-bold text-gold-dark">00</span>
+              <span class="text-[10px] uppercase tracking-wider text-ink-muted">Days</span>
+            </div>
+            <div>
+              <span id="cd3-hours" class="block font-serif text-lg sm:text-xl font-bold text-gold-dark">00</span>
+              <span class="text-[10px] uppercase tracking-wider text-ink-muted">Hours</span>
+            </div>
+            <div>
+              <span id="cd3-mins" class="block font-serif text-lg sm:text-xl font-bold text-gold-dark">00</span>
+              <span class="text-[10px] uppercase tracking-wider text-ink-muted">Mins</span>
+            </div>
+            <div>
+              <span id="cd3-secs" class="block font-serif text-lg sm:text-xl font-bold text-crimson">00</span>
+              <span class="text-[10px] uppercase tracking-wider text-ink-muted">Secs</span>
+            </div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ==========================================================================
-       4. INTERACTIVE "PULL-TO-REVEAL / TAP WAX SEAL" ROYAL INVITATION SCROLL
-       ========================================================================== -->
-  <section id="invitation-scroll" class="relative py-20 sm:py-28 px-4 sm:px-6 islamic-pattern-bg">
-    <div class="max-w-3xl mx-auto text-center">
-      <span class="font-cinzel text-xs tracking-[0.3em] uppercase text-antiqueGold-400">Official Royal Decree</span>
-      <h2 class="font-cinzel text-3xl sm:text-4xl font-bold gold-foil-text mt-2 mb-3">
-        The Nikah Invitation Card
-      </h2>
-      <p class="font-cormorant italic text-lg sm:text-xl text-ivoryCream/85 mb-10">
-        Tap the royal gold wax seal or pull the silk tassel below to unroll the formal invitation.
+  <!-- BLESSINGS & FAMILIES INVITATION SECTION -->
+  <section class="py-12 sm:py-16 px-4 reveal-section">
+    <div class="max-w-3xl mx-auto royal-card rounded-3xl p-8 sm:p-12 text-center">
+      <p class="uppercase tracking-[0.26em] text-xs font-semibold text-gold-dark mb-3">
+        ✦ Blessings &amp; Invitation ✦
       </p>
+      <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ink mb-6">
+        The Families Of
+      </h2>
 
-      <!-- Interactive Scroll Container -->
-      <div class="relative max-w-2xl mx-auto">
-        <!-- Top Gold Scroll Roller Bar -->
-        <div class="h-7 rounded-full bg-gradient-to-r from-antiqueGold-600 via-antiqueGold-300 to-antiqueGold-600 shadow-lg border border-antiqueGold-200/60 flex items-center justify-between px-3">
-          <span class="w-3 h-3 rounded-full bg-burgundyRoyal-900 border border-antiqueGold-200"></span>
-          <span class="font-cinzel text-[10px] tracking-[0.35em] uppercase text-emeraldRoyal-950 font-bold">M &bull; A &bull; 2027</span>
-          <span class="w-3 h-3 rounded-full bg-burgundyRoyal-900 border border-antiqueGold-200"></span>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 items-center my-6">
+        <div class="p-4 rounded-2xl bg-ivory-warm/80 border border-gold/25">
+          <p class="text-[11px] uppercase tracking-[0.2em] text-gold-dark font-semibold mb-1">Groom's Parents</p>
+          <p class="font-serif text-lg sm:text-xl font-bold text-ink">Mir Sabith Raza</p>
+          <p class="font-editorial italic text-base text-crimson">&amp;</p>
+          <p class="font-serif text-lg sm:text-xl font-bold text-ink">Abbasi Banu</p>
         </div>
 
-        <!-- Closed Seal & Pull Tassel Trigger Area -->
-        <div id="scrollClosedCover" class="relative bg-gradient-to-b from-burgundyRoyal-900 via-burgundyRoyal-950 to-emeraldRoyal-950 border-x-2 border-antiqueGold-400/50 py-12 px-6 transition-all duration-500">
-          <p class="font-cinzel text-xs tracking-[0.25em] uppercase text-antiqueGold-300 mb-6">
-            Sealed with Love &amp; Prayers
+        <div class="p-4 rounded-2xl bg-ivory-warm/80 border border-gold/25">
+          <p class="text-[11px] uppercase tracking-[0.2em] text-gold-dark font-semibold mb-1">Bride's Parents</p>
+          <p class="font-serif text-lg sm:text-xl font-bold text-ink">Mir Abbas</p>
+          <p class="font-editorial italic text-base text-crimson">&amp;</p>
+          <p class="font-serif text-lg sm:text-xl font-bold text-ink">Naseema</p>
+        </div>
+      </div>
+
+      <p class="font-editorial text-xl sm:text-2xl text-ink-muted leading-relaxed max-w-xl mx-auto mt-6">
+        Cordially invite you and your esteemed family to grace the auspicious wedding celebrations of their beloved children
+        <span class="text-ink font-semibold">Mir Mashiyat Abbas</span> &amp; <span class="text-ink font-semibold">Anushe Zainab</span>.
+      </p>
+    </div>
+  </section>
+
+  <!-- NUMBERED CELEBRATION CHAPTERS (01 Alipur & 02 Narsipura) -->
+  <section id="events" class="py-12 sm:py-20 px-4 reveal-section">
+    <div class="max-w-5xl mx-auto space-y-14">
+
+      <!-- CHAPTER 01: ALIPUR, KARNATAKA -->
+      <div class="royal-card rounded-3xl p-6 sm:p-10 md:p-12">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between border-b border-gold/25 pb-6 mb-8 gap-4">
+          <div>
+            <span class="text-xs font-bold tracking-[0.25em] uppercase text-crimson block mb-1.5">
+              01 / Pre-Wedding Celebrations
+            </span>
+            <h2 class="font-serif text-2xl sm:text-4xl font-bold text-ink">
+              Alipur, Karnataka
+            </h2>
+          </div>
+          <p class="font-editorial italic text-lg text-ink-muted">
+            ◆ Pre-wedding rituals, warmth &amp; family gatherings
           </p>
+        </div>
 
-          <!-- Interactive Embossed Wax Seal Button -->
-          <button
-            id="openScrollBtn"
-            type="button"
-            class="wax-seal-btn relative w-28 h-28 sm:w-32 sm:h-32 mx-auto rounded-full bg-gradient-to-br from-antiqueGold-200 via-antiqueGold-400 to-antiqueGold-600 shadow-goldSeal flex flex-col items-center justify-center border-4 border-antiqueGold-200/70 cursor-pointer group"
-          >
-            <div class="w-22 h-22 sm:w-24 sm:h-24 rounded-full border border-emeraldRoyal-950/40 flex flex-col items-center justify-center p-2">
-              <span class="font-cinzel font-extrabold text-xl sm:text-2xl text-emeraldRoyal-950 tracking-wider">M&amp;A</span>
-              <span class="font-cinzel text-[9px] font-bold uppercase tracking-widest text-emeraldRoyal-950/90 mt-0.5">Tap Seal</span>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Haldi Card -->
+          <div class="rounded-2xl bg-ivory-warm border border-gold/30 p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="px-3 py-1 rounded-full bg-gold/15 text-gold-dark text-xs font-semibold">
+                  11:00 AM Onwards
+                </span>
+                <span class="text-xs uppercase tracking-widest text-ink-muted font-medium">Alipur</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-ink mb-2">Rasm-e-Haldi</h3>
+              <p class="text-sm text-ink-muted leading-relaxed mb-4">
+                A joyful morning filled with traditional turmeric blessings, floral decor, and festive family warmth in Alipur.
+              </p>
             </div>
-          </button>
+            <div class="pt-4 border-t border-gold/20 flex items-center justify-between text-xs text-ink">
+              <span class="font-semibold">📍 Alipur, Karnataka</span>
+              <a href="#venues" class="text-crimson font-semibold hover:underline">View Location →</a>
+            </div>
+          </div>
 
-          <!-- Decorative Hanging Silk Tassel -->
-          <div class="mt-4 flex flex-col items-center tassel-sway">
-            <div class="w-1 h-8 bg-gradient-to-b from-antiqueGold-300 to-antiqueGold-500"></div>
-            <button
-              id="pullTasselBtn"
-              type="button"
-              class="px-5 py-2 rounded-full border border-antiqueGold-400/50 bg-emeraldRoyal-950/80 text-antiqueGold-200 font-cinzel text-[11px] tracking-[0.22em] uppercase hover:bg-antiqueGold-400 hover:text-emeraldRoyal-950 transition-colors cursor-pointer"
-            >
-              <i class="fa-solid fa-angles-down mr-1.5"></i> Pull Tassel to Unroll
+          <!-- Shukrana Card -->
+          <div class="rounded-2xl bg-ivory-warm border border-gold/30 p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="px-3 py-1 rounded-full bg-crimson/10 text-crimson text-xs font-semibold">
+                  7:30 PM Onwards
+                </span>
+                <span class="text-xs uppercase tracking-widest text-ink-muted font-medium">Alipur</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-ink mb-2">Mehfil-e-Shukrana</h3>
+              <p class="text-sm text-ink-muted leading-relaxed mb-4">
+                An evening of gratitude, prayers, and celebratory dinner surrounded by loved ones in Alipur.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-gold/20 flex items-center justify-between text-xs text-ink">
+              <span class="font-semibold">📍 Alipur, Karnataka</span>
+              <a href="#venues" class="text-crimson font-semibold hover:underline">View Location →</a>
+            </div>
+          </div>
+        </div>
+        <p class="text-xs text-ink-light mt-5 text-right">All timings shown in India Standard Time (IST).</p>
+      </div>
+
+      <!-- CHAPTER 02: NARSIPURA, KARNATAKA -->
+      <div class="royal-card rounded-3xl p-6 sm:p-10 md:p-12 ring-1 ring-gold/40">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between border-b border-gold/25 pb-6 mb-8 gap-4">
+          <div>
+            <span class="text-xs font-bold tracking-[0.25em] uppercase text-crimson block mb-1.5">
+              02 / The Sacred Union
+            </span>
+            <h2 class="font-serif text-2xl sm:text-4xl font-bold text-ink">
+              Narsipura, Karnataka
+            </h2>
+          </div>
+          <p class="font-editorial italic text-lg text-ink-muted">
+            ◆ Nikah-e-Mubarak &amp; Wedding Banquet
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+          <div class="rounded-2xl bg-ivory-warm border border-gold/30 p-6">
+            <span class="inline-block px-3 py-1 rounded-full bg-crimson text-ivory text-xs font-semibold mb-3">
+              Nikah Ceremony • 11:30 AM
+            </span>
+            <h3 class="font-serif text-2xl font-bold text-ink mb-2">Nikah-e-Mubarak</h3>
+            <p class="text-sm text-ink-muted leading-relaxed mb-4">
+              Join us in prayers as <strong class="text-ink">Mir Mashiyat Abbas</strong> and <strong class="text-ink">Anushe Zainab</strong> unite in the sacred bond of Nikah in Narsipura.
+            </p>
+            <p class="text-xs font-semibold text-gold-dark">Followed by Royal Wedding Feast (Dawat-e-Walima / Lunch)</p>
+          </div>
+
+          <div class="rounded-2xl bg-ivory-sand/70 border border-gold/30 p-6 text-center">
+            <p class="font-arabic text-2xl text-gold-dark mb-2" dir="rtl">
+              بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
+            </p>
+            <p class="font-editorial italic text-base text-ink-muted mb-4">
+              “May Allah bless you both, shower His blessings upon you, and unite you in goodness.”
+            </p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Narsipura+Karnataka" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gold-dark text-ivory text-xs font-semibold uppercase tracking-wider hover:bg-crimson transition-colors">
+              <span>📍 Get Directions to Narsipura</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- COUPLE MUGHAL ARCH PROFILES (rasakina.com style) -->
+  <section id="couple" class="py-12 sm:py-20 px-4 reveal-section">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-12">
+        <p class="uppercase tracking-[0.26em] text-xs font-semibold text-gold-dark mb-2">
+          ✦ The Blessed Pair ✦
+        </p>
+        <h2 class="font-serif text-2xl sm:text-4xl font-bold text-ink">
+          Groom &amp; Bride
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-10">
+        <!-- Groom Arch Card -->
+        <div class="mughal-arch px-7 pt-12 pb-10 text-center">
+          <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-ivory-sand border border-gold/50 flex items-center justify-center font-serif text-xl font-bold text-gold-dark">
+            MA
+          </div>
+          <p class="uppercase tracking-[0.25em] text-[11px] font-bold text-crimson mb-2">
+            The Groom
+          </p>
+          <h3 class="font-display text-2xl sm:text-3xl font-bold text-ink mb-3">
+            Mir Mashiyat Abbas
+          </h3>
+          <div class="w-16 h-px bg-gold/40 mx-auto my-4"></div>
+          <p class="text-xs uppercase tracking-widest text-ink-muted mb-1">Son of</p>
+          <p class="font-serif text-base sm:text-lg font-semibold text-ink">
+            Mir Sabith Raza &amp; Abbasi Banu
+          </p>
+        </div>
+
+        <!-- Bride Arch Card -->
+        <div class="mughal-arch px-7 pt-12 pb-10 text-center">
+          <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-ivory-sand border border-gold/50 flex items-center justify-center font-serif text-xl font-bold text-crimson">
+            AZ
+          </div>
+          <p class="uppercase tracking-[0.25em] text-[11px] font-bold text-crimson mb-2">
+            The Bride
+          </p>
+          <h3 class="font-display text-2xl sm:text-3xl font-bold text-ink mb-3">
+            Anushe Zainab
+          </h3>
+          <div class="w-16 h-px bg-gold/40 mx-auto my-4"></div>
+          <p class="text-xs uppercase tracking-widest text-ink-muted mb-1">Daughter of</p>
+          <p class="font-serif text-base sm:text-lg font-semibold text-ink">
+            Mir Abbas &amp; Naseema
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE PULL-TASSEL SAVE THE DATE + WAX SEAL INVITATION (rasakina.com signature interactions) -->
+  <section id="invitation" class="py-12 sm:py-20 px-4 reveal-section">
+    <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+
+      <!-- Left: Pull-to-Reveal Save the Date Scroll -->
+      <div class="royal-card rounded-3xl p-8 text-center">
+        <p class="uppercase tracking-[0.24em] text-xs font-semibold text-gold-dark mb-1">
+          Save The Date
+        </p>
+        <p class="font-editorial italic text-lg text-ink-muted mb-5">
+          Pull the golden tassel to unroll
+        </p>
+
+        <!-- Wooden & Gold Scroll Roller -->
+        <div class="relative max-w-xs mx-auto">
+          <div class="h-4 rounded-full bg-gradient-to-r from-gold-dark via-gold-light to-gold-dark shadow-md border border-gold-dark/40"></div>
+
+          <!-- Unrolling Parchment -->
+          <div id="scrollParchment" class="scroll-parchment bg-ivory-card border-x border-gold/35 px-5 text-center shadow-inner">
+            <p class="text-xs uppercase tracking-[0.25em] text-crimson font-semibold mb-1">Sunday</p>
+            <p class="font-display text-4xl font-bold gold-foil-text my-1">17</p>
+            <p class="font-serif text-lg font-semibold text-ink uppercase tracking-widest">January 2027</p>
+            <div class="my-3 text-gold-dark">◆</div>
+            <p class="font-serif text-base font-bold text-ink">Nikah-e-Mubarak</p>
+            <p class="text-xs text-ink-muted mt-1">Narsipura, Karnataka • India</p>
+            <p class="text-[11px] text-gold-dark mt-3">Haldi &amp; Shukrana at Alipur</p>
+          </div>
+
+          <div class="h-4 rounded-full bg-gradient-to-r from-gold-dark via-gold-light to-gold-dark shadow-md border border-gold-dark/40"></div>
+
+          <!-- Interactive Hanging Tassel -->
+          <div class="flex flex-col items-center">
+            <div class="w-0.5 h-8 bg-gold-dark"></div>
+            <button id="tasselBtn" type="button" class="tassel-sway group flex flex-col items-center focus:outline-none" aria-label="Pull tassel to reveal save the date">
+              <span class="w-5 h-5 rounded-full bg-gradient-to-b from-gold-light to-gold-dark border border-gold-dark shadow"></span>
+              <span class="w-7 h-10 -mt-1 rounded-b-xl bg-gradient-to-b from-crimson to-crimson-deep border-x border-b border-gold/60 flex items-center justify-center text-[10px] text-gold-light font-bold shadow-md">
+                ❖
+              </span>
+              <span id="tasselHint" class="mt-2 text-xs font-semibold text-gold-dark group-hover:text-crimson transition-colors">
+                ↓ Pull the tassel down
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Tap-the-Seal Formal Invitation Envelope -->
+      <div class="royal-card rounded-3xl p-8 text-center">
+        <p class="uppercase tracking-[0.24em] text-xs font-semibold text-crimson mb-1">
+          ✦ You're Invited ✦
+        </p>
+        <h3 class="font-serif text-2xl font-bold text-ink mb-2">
+          A Blessed Invitation
+        </h3>
+        <p class="text-xs text-ink-muted mb-6">
+          Mashiyat &amp; Anushe • Nikah-e-Mubarak • Narsipura
+        </p>
+
+        <!-- Closed Seal State -->
+        <div id="sealPrompt" class="py-6 flex flex-col items-center">
+          <button id="waxSealBtn" type="button" class="wax-seal w-24 h-24 rounded-full flex flex-col items-center justify-center text-gold-light cursor-pointer" aria-label="Tap wax seal to open invitation">
+            <span class="font-display text-xl font-bold tracking-wider">M&amp;A</span>
+            <span class="text-[9px] uppercase tracking-[0.2em] opacity-90 mt-0.5">Nikah</span>
+          </button>
+          <p class="mt-4 text-xs font-semibold text-gold-dark animate-pulse">
+            Tap the seal to open your invitation
+          </p>
+        </div>
+
+        <!-- Revealed Invitation Card -->
+        <div id="invitationBody" class="invitation-body text-center border-t border-gold/25 pt-5">
+          <p class="text-xs uppercase tracking-[0.25em] text-gold-dark font-semibold mb-2">
+            ✦ Bismillah ✦
+          </p>
+          <h4 class="font-serif text-xl font-bold text-ink mb-2">
+            Our Nikah in Narsipura
+          </h4>
+          <p class="font-editorial text-lg text-ink-muted leading-relaxed mb-4">
+            With the blessings of Allah and our parents — <strong class="text-ink">Mir Sabith Raza &amp; Abbasi Banu</strong> and <strong class="text-ink">Mir Abbas &amp; Naseema</strong> — we joyfully invite you to share in our wedding celebrations.
+          </p>
+          <div class="bg-ivory-warm rounded-xl p-3.5 border border-gold/25 text-xs space-y-1.5 text-ink mb-4">
+            <p><strong>Haldi &amp; Shukrana:</strong> Alipur, Karnataka</p>
+            <p><strong>Nikah-e-Mubarak:</strong> Narsipura, Karnataka</p>
+          </div>
+          <button id="resealBtn" type="button" class="text-xs font-semibold text-crimson hover:underline">
+            ↺ Close &amp; Seal Again
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CELEBRATION VENUES & DIRECTIONS (rasakina.com style) -->
+  <section id="venues" class="py-12 sm:py-20 px-4 reveal-section">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-12">
+        <p class="uppercase tracking-[0.26em] text-xs font-semibold text-gold-dark mb-2">
+          ✦ Celebration Journey ✦
+        </p>
+        <h2 class="font-serif text-2xl sm:text-4xl font-bold text-ink">
+          Our Celebration Venues
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Venue 1: Haldi at Alipur -->
+        <div class="royal-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-2.5 py-0.5 rounded bg-gold/15 text-gold-dark text-[11px] font-bold uppercase tracking-wider mb-3">
+              Event 01 • Haldi
+            </span>
+            <h3 class="font-serif text-xl font-bold text-ink mb-1">Alipur, Karnataka</h3>
+            <p class="text-xs text-ink-muted mb-4">Chikkaballapur District, Karnataka, India</p>
+          </div>
+          <div class="flex items-center gap-2 pt-3 border-t border-gold/20">
+            <a href="https://www.google.com/maps/search/?api=1&query=Alipur+Karnataka" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2 rounded-lg bg-gold-dark text-ivory text-xs font-semibold hover:bg-crimson transition-colors">
+              View Location
+            </a>
+            <button type="button" data-copy="Alipur, Karnataka, India" class="copy-addr-btn px-3 py-2 rounded-lg border border-gold/40 text-xs font-semibold text-ink hover:bg-ivory-sand transition-colors">
+              Copy
             </button>
           </div>
         </div>
 
-        <!-- Unrolled Ornate Parchment Invitation Content -->
-        <div id="scrollParchment" class="scroll-parchment bg-gradient-to-b from-[#fcf7eb] via-[#f8eed8] to-[#f3e3c3] text-emeraldRoyal-950 border-x-2 border-antiqueGold-500 shadow-royalCard">
-          <div class="p-6 sm:p-12 m-3 sm:m-5 border-2 border-antiqueGold-500/70 rounded-2xl relative">
-            <!-- Inner Corner Ornaments -->
-            <div class="text-burgundyRoyal-800 font-amiri text-2xl sm:text-3xl mb-2">
-              بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
-            </div>
-            <p class="font-cinzel text-[10px] sm:text-xs tracking-[0.28em] uppercase text-antiqueGold-600 font-bold mb-6">
-              Nikah-e-Mubarak Invitation
-            </p>
-
-            <p class="font-cormorant text-lg sm:text-xl text-emeraldRoyal-900 leading-relaxed mb-4">
-              Together with their beloved parents,<br/>
-              <strong class="font-semibold text-burgundyRoyal-900">Mir Sabith Raza &amp; Abbasi Banu</strong><br/>
-              <span class="italic text-base">and</span><br/>
-              <strong class="font-semibold text-burgundyRoyal-900">Mir Abbas &amp; Naseema</strong>
-            </p>
-
-            <p class="font-cormorant italic text-lg sm:text-xl text-emeraldRoyal-800 mb-5">
-              request the honour of your presence and prayers at the auspicious wedding of
-            </p>
-
-            <div class="my-6 py-5 px-4 rounded-xl bg-emeraldRoyal-950 text-ivoryCream border border-antiqueGold-400 shadow-inner">
-              <h3 class="font-cinzel text-2xl sm:text-3xl font-bold gold-foil-text">
-                Mir Mashiyat Abbas
-              </h3>
-              <p class="font-cormorant italic text-xl text-antiqueGold-200 my-1">weds</p>
-              <h3 class="font-cinzel text-2xl sm:text-3xl font-bold gold-foil-text">
-                Anushe Zainab
-              </h3>
-            </div>
-
-            <!-- Summary of Venues -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-left my-6">
-              <div class="p-4 rounded-xl bg-white/70 border border-antiqueGold-500/40">
-                <p class="font-cinzel text-[10px] tracking-[0.2em] uppercase text-burgundyRoyal-800 font-bold">Haldi &amp; Shukrana</p>
-                <p class="font-cormorant text-lg font-bold text-emeraldRoyal-950 mt-0.5">Alipur, Karnataka</p>
-                <p class="text-xs text-emeraldRoyal-800 mt-1">Pre-wedding Haldi festivities &amp; evening Mehfil-e-Shukrana</p>
-              </div>
-              <div class="p-4 rounded-xl bg-white/70 border border-antiqueGold-500/40">
-                <p class="font-cinzel text-[10px] tracking-[0.2em] uppercase text-burgundyRoyal-800 font-bold">Nikah-e-Mubarak</p>
-                <p class="font-cormorant text-lg font-bold text-emeraldRoyal-950 mt-0.5">Narsipura, Karnataka</p>
-                <p class="text-xs text-emeraldRoyal-800 mt-1">Sacred Marriage Ceremony &amp; Royal Wedding Banquet</p>
-              </div>
-            </div>
-
-            <p class="font-cormorant italic text-lg text-burgundyRoyal-900 mb-6">
-              &ldquo;Your presence and heartfelt duas will multiply our joy.&rdquo;
-            </p>
-
-            <!-- Roll Up / Close Reset Button -->
-            <div class="flex flex-wrap items-center justify-center gap-3">
-              <a href="#rsvp" class="px-6 py-2.5 rounded-full bg-emeraldRoyal-900 text-antiqueGold-200 font-cinzel text-[11px] tracking-[0.2em] uppercase hover:bg-emeraldRoyal-800 transition-colors">
-                RSVP Now
-              </a>
-              <button
-                id="closeScrollBtn"
-                type="button"
-                class="px-6 py-2.5 rounded-full border border-burgundyRoyal-800/50 text-burgundyRoyal-900 font-cinzel text-[11px] tracking-[0.2em] uppercase hover:bg-burgundyRoyal-900 hover:text-ivoryCream transition-colors cursor-pointer"
-              >
-                <i class="fa-solid fa-angles-up mr-1.5"></i> Roll It Up / Close
-              </button>
-            </div>
+        <!-- Venue 2: Shukrana at Alipur -->
+        <div class="royal-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-2.5 py-0.5 rounded bg-gold/15 text-gold-dark text-[11px] font-bold uppercase tracking-wider mb-3">
+              Event 02 • Shukrana
+            </span>
+            <h3 class="font-serif text-xl font-bold text-ink mb-1">Alipur, Karnataka</h3>
+            <p class="text-xs text-ink-muted mb-4">Mehfil-e-Shukrana Venue, Alipur, Karnataka</p>
+          </div>
+          <div class="flex items-center gap-2 pt-3 border-t border-gold/20">
+            <a href="https://www.google.com/maps/search/?api=1&query=Alipur+Karnataka" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2 rounded-lg bg-gold-dark text-ivory text-xs font-semibold hover:bg-crimson transition-colors">
+              View Location
+            </a>
+            <button type="button" data-copy="Alipur, Karnataka, India" class="copy-addr-btn px-3 py-2 rounded-lg border border-gold/40 text-xs font-semibold text-ink hover:bg-ivory-sand transition-colors">
+              Copy
+            </button>
           </div>
         </div>
 
-        <!-- Bottom Gold Scroll Roller Bar -->
-        <div class="h-7 rounded-full bg-gradient-to-r from-antiqueGold-600 via-antiqueGold-300 to-antiqueGold-600 shadow-lg border border-antiqueGold-200/60 flex items-center justify-between px-3">
-          <span class="w-3 h-3 rounded-full bg-burgundyRoyal-900 border border-antiqueGold-200"></span>
-          <span class="font-amiri text-xs text-emeraldRoyal-950 font-bold">بارك الله لكما وبارك عليكما</span>
-          <span class="w-3 h-3 rounded-full bg-burgundyRoyal-900 border border-antiqueGold-200"></span>
+        <!-- Venue 3: Marriage at Narsipura -->
+        <div class="royal-card rounded-2xl p-6 flex flex-col justify-between ring-1 ring-gold/40">
+          <div>
+            <span class="inline-block px-2.5 py-0.5 rounded bg-crimson text-ivory text-[11px] font-bold uppercase tracking-wider mb-3">
+              Event 03 • Nikah
+            </span>
+            <h3 class="font-serif text-xl font-bold text-ink mb-1">Narsipura, Karnataka</h3>
+            <p class="text-xs text-ink-muted mb-4">Nikah-e-Mubarak Banquet Hall, Narsipura, Karnataka</p>
+          </div>
+          <div class="flex items-center gap-2 pt-3 border-t border-gold/20">
+            <a href="https://www.google.com/maps/search/?api=1&query=Narsipura+Karnataka" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2 rounded-lg bg-crimson text-ivory text-xs font-semibold hover:bg-gold-dark transition-colors">
+              View Location
+            </a>
+            <button type="button" data-copy="Narsipura, Karnataka, India" class="copy-addr-btn px-3 py-2 rounded-lg border border-gold/40 text-xs font-semibold text-ink hover:bg-ivory-sand transition-colors">
+              Copy
+            </button>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ==========================================================================
-       5. CELEBRATION EVENTS & SCHEDULE (TABS & ROYAL CARDS)
-       ========================================================================== -->
-  <section id="events" class="relative py-20 sm:py-28 px-4 sm:px-6 bg-gradient-to-b from-emeraldRoyal-950 via-emeraldRoyal-900/50 to-emeraldRoyal-950">
-    <div class="max-w-6xl mx-auto">
-      <!-- Section Header -->
-      <div class="text-center mb-12">
-        <span class="font-cinzel text-xs tracking-[0.3em] uppercase text-antiqueGold-400">Royal Itinerary</span>
-        <h2 class="font-cinzel text-3xl sm:text-4xl md:text-5xl font-bold gold-foil-text mt-2">
-          Celebration Events &amp; Schedule
-        </h2>
-        <p class="font-cormorant italic text-xl text-ivoryCream/85 max-w-2xl mx-auto mt-3">
-          From the vibrant Haldi and soulful Shukrana in Alipur to the sacred Nikah in Narsipura.
+  <!-- RSVP & BLESSINGS SECTION -->
+  <section id="rsvp" class="py-12 sm:py-20 px-4 reveal-section">
+    <div class="max-w-2xl mx-auto royal-card rounded-3xl p-8 sm:p-12">
+      <div class="text-center mb-8">
+        <p class="uppercase tracking-[0.26em] text-xs font-semibold text-gold-dark mb-2">
+          ✦ Kindly Respond ✦
         </p>
-
-        <!-- Filter Tabs -->
-        <div class="inline-flex flex-wrap justify-center gap-2 mt-8 p-1.5 rounded-full bg-emeraldRoyal-950/90 border border-antiqueGold-400/30">
-          <button type="button" data-filter="all" class="event-filter-btn active px-5 py-2 rounded-full font-cinzel text-xs tracking-widest uppercase bg-antiqueGold-400 text-emeraldRoyal-950 font-bold transition-all">
-            All Celebrations (3)
-          </button>
-          <button type="button" data-filter="Alipur" class="event-filter-btn px-5 py-2 rounded-full font-cinzel text-xs tracking-widest uppercase text-antiqueGold-200 hover:text-white transition-all">
-            Alipur, Karnataka
-          </button>
-          <button type="button" data-filter="Narsipura" class="event-filter-btn px-5 py-2 rounded-full font-cinzel text-xs tracking-widest uppercase text-antiqueGold-200 hover:text-white transition-all">
-            Narsipura, Karnataka
-          </button>
-        </div>
-      </div>
-
-      <!-- Dynamic Event Cards Grid (Populated from WEDDING_CONFIG) -->
-      <div id="eventsGrid" class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-        <!-- Rendered by JavaScript -->
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================================================
-       6. CELEBRATION JOURNEY MAP & TRAVEL / STAY INFO
-       ========================================================================== -->
-  <section id="journey" class="relative py-20 sm:py-28 px-4 sm:px-6 islamic-pattern-bg">
-    <div class="max-w-6xl mx-auto">
-      <div class="text-center mb-14">
-        <span class="font-cinzel text-xs tracking-[0.3em] uppercase text-antiqueGold-400">Across Karnataka</span>
-        <h2 class="font-cinzel text-3xl sm:text-4xl md:text-5xl font-bold gold-foil-text mt-2">
-          Celebration Journey &amp; Travel
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ink">
+          RSVP &amp; Wishes
         </h2>
-        <p class="font-cormorant italic text-xl text-ivoryCream/85 max-w-2xl mx-auto mt-3">
-          Follow the royal wedding trail from Alipur to Narsipura, Karnataka.
+        <p class="text-sm text-ink-muted mt-2">
+          Your presence and prayers are the greatest blessing to our families.
         </p>
       </div>
 
-      <!-- Two-Stop Route Timeline -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-        <!-- Route Stops Column -->
-        <div class="lg:col-span-6 space-y-6">
-          <!-- Stop 1: Alipur -->
-          <div class="royal-frame rounded-3xl bg-emeraldRoyal-900/85 p-6 sm:p-8 shadow-royalCard">
-            <div class="flex items-start justify-between gap-4">
-              <div>
-                <span class="inline-block px-3 py-1 rounded-full bg-antiqueGold-400/15 border border-antiqueGold-400/40 font-cinzel text-[10px] tracking-[0.2em] uppercase text-antiqueGold-300">
-                  Chapter I &bull; Pre-Wedding
-                </span>
-                <h3 class="font-cinzel text-2xl font-bold gold-foil-text mt-2">Alipur, Karnataka</h3>
-                <p class="font-cormorant text-lg text-ivoryCream/90 mt-1">
-                  Hosting the vibrant <strong>Haldi Ceremony</strong> &amp; the soulful evening of <strong>Mehfil-e-Shukrana</strong>.
-                </p>
-              </div>
-              <div class="w-12 h-12 rounded-2xl bg-burgundyRoyal-900 border border-antiqueGold-400/50 flex items-center justify-center shrink-0">
-                <i class="fa-solid fa-mosque text-antiqueGold-300 text-lg"></i>
-              </div>
-            </div>
-            <div class="mt-5 pt-4 border-t border-antiqueGold-400/20 flex flex-wrap items-center justify-between gap-3 text-xs text-ivoryCream/80">
-              <span><i class="fa-solid fa-car text-antiqueGold-400 mr-1.5"></i> ~75 km from Kempegowda Intl. Airport (BLR)</span>
-              <a href="https://www.google.com/maps/search/?api=1&query=Alipur,+Karnataka,+India" target="_blank" rel="noopener noreferrer" class="font-cinzel tracking-wider uppercase text-antiqueGold-300 hover:underline">
-                Directions <i class="fa-solid fa-arrow-up-right-from-square ml-1"></i>
-              </a>
-            </div>
+      <form id="rsvpForm" class="space-y-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-ink-muted mb-1">Full Name *</label>
+            <input type="text" id="guestName" required placeholder="Enter your name" class="w-full px-4 py-2.5 rounded-xl bg-ivory-warm border border-gold/35 text-sm text-ink focus:outline-none focus:border-gold-dark" />
           </div>
-
-          <!-- Connecting Route Line -->
-          <div class="flex items-center justify-center gap-3 text-antiqueGold-400">
-            <span class="h-[1px] w-16 bg-antiqueGold-400/40"></span>
-            <span class="font-cinzel text-[11px] tracking-[0.25em] uppercase px-3 py-1 rounded-full border border-antiqueGold-400/30 bg-emeraldRoyal-950">
-              <i class="fa-solid fa-route mr-1.5"></i> Journey to the Nikah Venue
-            </span>
-            <span class="h-[1px] w-16 bg-antiqueGold-400/40"></span>
-          </div>
-
-          <!-- Stop 2: Narsipura -->
-          <div class="royal-frame rounded-3xl bg-burgundyRoyal-950/85 p-6 sm:p-8 shadow-royalCard">
-            <div class="flex items-start justify-between gap-4">
-              <div>
-                <span class="inline-block px-3 py-1 rounded-full bg-antiqueGold-400/15 border border-antiqueGold-400/40 font-cinzel text-[10px] tracking-[0.2em] uppercase text-antiqueGold-300">
-                  Chapter II &bull; The Nikah
-                </span>
-                <h3 class="font-cinzel text-2xl font-bold gold-foil-text mt-2">Narsipura, Karnataka</h3>
-                <p class="font-cormorant text-lg text-ivoryCream/90 mt-1">
-                  Hosting the auspicious <strong>Nikah-e-Mubarak</strong> &amp; Royal Wedding Banquet.
-                </p>
-              </div>
-              <div class="w-12 h-12 rounded-2xl bg-emeraldRoyal-900 border border-antiqueGold-400/50 flex items-center justify-center shrink-0">
-                <i class="fa-solid fa-rings-wedding fa-heart text-antiqueGold-300 text-lg"></i>
-              </div>
-            </div>
-            <div class="mt-5 pt-4 border-t border-antiqueGold-400/20 flex flex-wrap items-center justify-between gap-3 text-xs text-ivoryCream/80">
-              <span><i class="fa-solid fa-hotel text-antiqueGold-400 mr-1.5"></i> Guest hospitality &amp; stay arranged nearby</span>
-              <a href="https://www.google.com/maps/search/?api=1&query=Narsipura,+Karnataka,+India" target="_blank" rel="noopener noreferrer" class="font-cinzel tracking-wider uppercase text-antiqueGold-300 hover:underline">
-                Directions <i class="fa-solid fa-arrow-up-right-from-square ml-1"></i>
-              </a>
-            </div>
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-ink-muted mb-1">Number of Guests</label>
+            <select id="guestCount" class="w-full px-4 py-2.5 rounded-xl bg-ivory-warm border border-gold/35 text-sm text-ink focus:outline-none focus:border-gold-dark">
+              <option value="1">1 Guest</option>
+              <option value="2" selected>2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="5+">Family (5+)</option>
+            </select>
           </div>
         </div>
 
-        <!-- Interactive Map & Hospitality Card Column -->
-        <div class="lg:col-span-6">
-          <div class="royal-frame rounded-3xl bg-emeraldRoyal-950/90 p-5 sm:p-6 shadow-royalCard">
-            <div class="flex items-center justify-between mb-4">
-              <div>
-                <h4 class="font-cinzel text-base sm:text-lg font-bold text-antiqueGold-300">Karnataka Celebration Map</h4>
-                <p class="text-xs text-ivoryCream/70">Switch view between Alipur &amp; Narsipura</p>
-              </div>
-              <div class="flex gap-2">
-                <button type="button" data-map="alipur" class="map-switch-btn active px-3 py-1.5 rounded-full font-cinzel text-[10px] tracking-wider uppercase bg-antiqueGold-400 text-emeraldRoyal-950 font-bold">
-                  Alipur
-                </button>
-                <button type="button" data-map="narsipura" class="map-switch-btn px-3 py-1.5 rounded-full font-cinzel text-[10px] tracking-wider uppercase border border-antiqueGold-400/40 text-antiqueGold-200">
-                  Narsipura
-                </button>
-              </div>
-            </div>
-
-            <!-- Embedded Google Map Frame -->
-            <div class="rounded-2xl overflow-hidden border border-antiqueGold-400/30 h-72 sm:h-80 bg-emeraldRoyal-900">
-              <iframe
-                id="journeyMapIframe"
-                title="Wedding Venue Location Map"
-                class="w-full h-full border-0 filter contrast-105"
-                loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"
-                src="https://maps.google.com/maps?q=Alipur,Karnataka,India&t=&z=13&ie=UTF8&iwloc=&output=embed"
-              ></iframe>
-            </div>
-
-            <!-- Travel Concierge Note -->
-            <div class="mt-5 p-4 rounded-2xl bg-emeraldRoyal-900/70 border border-antiqueGold-400/25 flex items-start gap-3.5">
-              <i class="fa-solid fa-concierge-bell text-antiqueGold-400 text-lg mt-0.5"></i>
-              <div class="text-xs sm:text-sm text-ivoryCream/85 leading-relaxed">
-                <strong class="font-cinzel text-antiqueGold-300 uppercase tracking-wider text-xs block mb-1">Guest Hospitality &amp; Transfers</strong>
-                Outstation guests arriving in Bengaluru or nearby stations can mention their arrival details in the RSVP section below so our family hospitality team can coordinate comfortable accommodation and local transfers between Alipur and Narsipura.
-              </div>
-            </div>
-          </div>
+        <div>
+          <label class="block text-xs font-semibold uppercase tracking-wider text-ink-muted mb-1">Attending Celebrations</label>
+          <select id="guestEvent" class="w-full px-4 py-2.5 rounded-xl bg-ivory-warm border border-gold/35 text-sm text-ink focus:outline-none focus:border-gold-dark">
+            <option value="All Celebrations (Alipur & Narsipura)">All Celebrations (Alipur &amp; Narsipura)</option>
+            <option value="Haldi & Shukrana (Alipur)">Haldi &amp; Shukrana (Alipur)</option>
+            <option value="Nikah-e-Mubarak (Narsipura)">Nikah-e-Mubarak (Narsipura)</option>
+          </select>
         </div>
+
+        <div>
+          <label class="block text-xs font-semibold uppercase tracking-wider text-ink-muted mb-1">Dua / Blessing Message</label>
+          <textarea id="guestNote" rows="3" placeholder="Write your prayers and wishes for Mashiyat & Anushe..." class="w-full px-4 py-2.5 rounded-xl bg-ivory-warm border border-gold/35 text-sm text-ink focus:outline-none focus:border-gold-dark"></textarea>
+        </div>
+
+        <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-gold-dark via-gold to-gold-dark text-ivory font-serif font-bold tracking-wider uppercase text-sm shadow-royal hover:opacity-95 transition-opacity">
+          Confirm Attendance &amp; Send Blessings
+        </button>
+      </form>
+
+      <!-- Confirmation Receipt -->
+      <div id="rsvpReceipt" class="hidden text-center py-6 space-y-3">
+        <div class="w-14 h-14 mx-auto rounded-full bg-gold/15 text-gold-dark flex items-center justify-center text-2xl">
+          ✓
+        </div>
+        <h3 class="font-serif text-xl font-bold text-ink">JazakAllah Khair!</h3>
+        <p id="receiptSummary" class="text-sm text-ink-muted max-w-md mx-auto"></p>
+        <button id="resetRsvpBtn" type="button" class="text-xs font-semibold text-crimson hover:underline pt-2">
+          Update RSVP Response
+        </button>
       </div>
     </div>
   </section>
 
-  <!-- ==========================================================================
-       7. INTERACTIVE RSVP & DUAS SECTION
-       ========================================================================== -->
-  <section id="rsvp" class="relative py-20 sm:py-28 px-4 sm:px-6 bg-gradient-to-b from-emeraldRoyal-950 via-burgundyRoyal-950/70 to-emeraldRoyal-950">
+  <!-- FOOTER -->
+  <footer class="border-t border-gold/25 bg-ivory-warm/80 py-12 px-4 text-center">
     <div class="max-w-3xl mx-auto">
-      <div class="royal-frame rounded-3xl bg-emeraldRoyal-950/90 p-7 sm:p-12 shadow-royalCard">
-        <div class="text-center mb-8">
-          <span class="font-cinzel text-xs tracking-[0.3em] uppercase text-antiqueGold-400">Kindly Respond</span>
-          <h2 class="font-cinzel text-3xl sm:text-4xl font-bold gold-foil-text mt-2">
-            RSVP &amp; Blessings
-          </h2>
-          <p class="font-cormorant italic text-lg sm:text-xl text-ivoryCream/85 mt-2">
-            Please confirm your presence so we may host you with warmth and care.
-          </p>
-        </div>
-
-        <!-- RSVP Form -->
-        <form id="rsvpForm" class="space-y-6">
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-            <div>
-              <label for="guestName" class="block font-cinzel text-xs tracking-widest uppercase text-antiqueGold-300 mb-2">
-                Full Name *
-              </label>
-              <input
-                id="guestName"
-                name="guestName"
-                type="text"
-                required
-                placeholder="e.g., Syed Imran & Family"
-                class="w-full px-4 py-3 rounded-xl bg-emeraldRoyal-900/80 border border-antiqueGold-400/35 text-ivoryCream placeholder-ivoryCream/40 focus:outline-none focus:border-antiqueGold-400"
-              />
-            </div>
-
-            <div>
-              <label for="guestPhone" class="block font-cinzel text-xs tracking-widest uppercase text-antiqueGold-300 mb-2">
-                Phone / WhatsApp *
-              </label>
-              <input
-                id="guestPhone"
-                name="guestPhone"
-                type="tel"
-                required
-                placeholder="+91 98765 43210"
-                class="w-full px-4 py-3 rounded-xl bg-emeraldRoyal-900/80 border border-antiqueGold-400/35 text-ivoryCream placeholder-ivoryCream/40 focus:outline-none focus:border-antiqueGold-400"
-              />
-            </div>
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-            <div>
-              <label for="guestCount" class="block font-cinzel text-xs tracking-widest uppercase text-antiqueGold-300 mb-2">
-                Number of Guests
-              </label>
-              <select
-                id="guestCount"
-                name="guestCount"
-                class="w-full px-4 py-3 rounded-xl bg-emeraldRoyal-900/80 border border-antiqueGold-400/35 text-ivoryCream focus:outline-none focus:border-antiqueGold-400"
-              >
-                <option value="1">1 Guest</option>
-                <option value="2" selected>2 Guests</option>
-                <option value="3">3 Guests</option>
-                <option value="4">4 Guests</option>
-                <option value="5+">5+ Family Members</option>
-              </select>
-            </div>
-
-            <div>
-              <label for="attendanceStatus" class="block font-cinzel text-xs tracking-widest uppercase text-antiqueGold-300 mb-2">
-                Will You Join Us?
-              </label>
-              <select
-                id="attendanceStatus"
-                name="attendanceStatus"
-                class="w-full px-4 py-3 rounded-xl bg-emeraldRoyal-900/80 border border-antiqueGold-400/35 text-ivoryCream focus:outline-none focus:border-antiqueGold-400"
-              >
-                <option value="Joyfully Attending">Joyfully Attending, Insha'Allah</option>
-                <option value="Sending Duas">Unable to Attend, Sending Duas</option>
-              </select>
-            </div>
-          </div>
-
-          <!-- Events Checkboxes -->
-          <div>
-            <span class="block font-cinzel text-xs tracking-widest uppercase text-antiqueGold-300 mb-3">
-              Celebrations You Will Grace
-            </span>
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-              <label class="flex items-center gap-3 p-3.5 rounded-xl border border-antiqueGold-400/30 bg-emeraldRoyal-900/60 cursor-pointer hover:border-antiqueGold-400">
-                <input type="checkbox" name="eventsAttending" value="Haldi (Alipur)" checked class="accent-antiqueGold-400 w-4 h-4" />
-                <span class="text-xs sm:text-sm text-ivoryCream">Haldi <span class="block text-[11px] text-antiqueGold-300">Alipur</span></span>
-              </label>
-              <label class="flex items-center gap-3 p-3.5 rounded-xl border border-antiqueGold-400/30 bg-emeraldRoyal-900/60 cursor-pointer hover:border-antiqueGold-400">
-                <input type="checkbox" name="eventsAttending" value="Mehfil-e-Shukrana (Alipur)" checked class="accent-antiqueGold-400 w-4 h-4" />
-                <span class="text-xs sm:text-sm text-ivoryCream">Shukrana <span class="block text-[11px] text-antiqueGold-300">Alipur</span></span>
-              </label>
-              <label class="flex items-center gap-3 p-3.5 rounded-xl border border-antiqueGold-400/30 bg-emeraldRoyal-900/60 cursor-pointer hover:border-antiqueGold-400">
-                <input type="checkbox" name="eventsAttending" value="Nikah-e-Mubarak (Narsipura)" checked class="accent-antiqueGold-400 w-4 h-4" />
-                <span class="text-xs sm:text-sm text-ivoryCream">Nikah <span class="block text-[11px] text-antiqueGold-300">Narsipura</span></span>
-              </label>
-            </div>
-          </div>
-
-          <!-- Personal Duas / Wishes -->
-          <div>
-            <label for="guestMessage" class="block font-cinzel text-xs tracking-widest uppercase text-antiqueGold-300 mb-2">
-              Heartfelt Wishes &amp; Duas for the Couple
-            </label>
-            <textarea
-              id="guestMessage"
-              name="guestMessage"
-              rows="3"
-              placeholder="Write your blessings, duas, or travel notes for Mir Mashiyat Abbas & Anushe Zainab..."
-              class="w-full px-4 py-3 rounded-xl bg-emeraldRoyal-900/80 border border-antiqueGold-400/35 text-ivoryCream placeholder-ivoryCream/40 focus:outline-none focus:border-antiqueGold-400"
-            ></textarea>
-          </div>
-
-          <button
-            type="submit"
-            class="w-full py-4 rounded-full bg-gradient-to-r from-antiqueGold-500 via-antiqueGold-400 to-antiqueGold-300 text-emeraldRoyal-950 font-cinzel font-bold text-xs sm:text-sm tracking-[0.22em] uppercase shadow-goldGlow hover:brightness-110 transition-all cursor-pointer"
-          >
-            <i class="fa-solid fa-paper-plane mr-2"></i> Send RSVP &amp; Blessings
-          </button>
-        </form>
-
-        <!-- Instant Confirmation Receipt (Hidden until submitted) -->
-        <div id="rsvpReceipt" class="hidden mt-8 p-6 rounded-2xl bg-emeraldRoyal-900/90 border border-antiqueGold-400 text-center">
-          <div class="w-12 h-12 mx-auto rounded-full bg-antiqueGold-400/20 border border-antiqueGold-400 flex items-center justify-center mb-3">
-            <i class="fa-solid fa-check text-antiqueGold-300 text-xl"></i>
-          </div>
-          <h3 class="font-cinzel text-xl font-bold gold-foil-text">JazakAllah Khair!</h3>
-          <p id="rsvpReceiptSummary" class="font-cormorant text-lg text-ivoryCream/90 mt-2"></p>
-          <button
-            id="resetRsvpBtn"
-            type="button"
-            class="mt-4 px-5 py-2 rounded-full border border-antiqueGold-400/50 text-antiqueGold-200 font-cinzel text-[11px] tracking-widest uppercase hover:bg-antiqueGold-400/15"
-          >
-            Update Response
-          </button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================================================
-       8. ROYAL FOOTER ("NOW & FOREVER")
-       ========================================================================== -->
-  <footer class="relative pt-16 pb-12 px-4 sm:px-6 bg-emeraldRoyal-950 border-t border-antiqueGold-400/25 text-center islamic-pattern-bg">
-    <div class="max-w-3xl mx-auto">
-      <p class="font-cinzel text-xs tracking-[0.35em] uppercase text-antiqueGold-400 mb-3">
-        Now &amp; Forever
-      </p>
-
-      <!-- Quranic Verse Surah Ar-Rum 30:21 -->
-      <p class="font-amiri text-2xl sm:text-3xl text-antiqueGold-200 leading-relaxed mb-2">
-        وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً
-      </p>
-      <p class="font-cormorant italic text-base sm:text-lg text-ivoryCream/80 mb-8">
-        &ldquo;And He placed between you affection and mercy.&rdquo; <span class="text-antiqueGold-400 text-xs not-italic font-cinzel">(Surah Ar-Rum 30:21)</span>
-      </p>
-
-      <!-- Monogram Badge -->
-      <div class="w-16 h-16 mx-auto rounded-full border border-antiqueGold-400/70 bg-burgundyRoyal-950 flex items-center justify-center shadow-goldGlow mb-5">
-        <span class="font-cinzel font-bold text-lg gold-foil-text tracking-wider">M&amp;A</span>
-      </div>
-
-      <h3 class="font-cinzel text-xl sm:text-2xl font-bold gold-foil-text">
+      <p class="font-display text-2xl sm:text-3xl font-bold gold-foil-text mb-2">
         Mir Mashiyat Abbas &amp; Anushe Zainab
-      </h3>
-      <p class="font-cormorant text-lg text-ivoryCream/75 mt-1">
-        Alipur &bull; Narsipura, Karnataka
       </p>
-
-      <div class="w-24 h-[1px] bg-antiqueGold-400/30 mx-auto my-6"></div>
-
-      <p class="text-xs text-ivoryCream/55 font-sans">
-        With love and warm regards from the families of <strong class="text-antiqueGold-200/80">Mir Sabith Raza</strong> &amp; <strong class="text-antiqueGold-200/80">Mir Abbas</strong>.
+      <p class="text-xs uppercase tracking-[0.24em] text-ink-muted mb-6">
+        Alipur &amp; Narsipura • Karnataka, India
+      </p>
+      <p class="font-editorial italic text-lg text-ink-muted max-w-lg mx-auto mb-6">
+        “Two souls with one shared thought — celebrated with love, family, and prayers. Thank you for being part of our forever.”
+      </p>
+      <div class="flex flex-wrap justify-center gap-5 text-xs font-medium text-ink-muted mb-8">
+        <a href="#home" class="hover:text-gold-dark">Home</a>
+        <a href="#countdown" class="hover:text-gold-dark">Countdown</a>
+        <a href="#events" class="hover:text-gold-dark">Events</a>
+        <a href="#couple" class="hover:text-gold-dark">Couple</a>
+        <a href="#invitation" class="hover:text-gold-dark">Invitation</a>
+        <a href="#venues" class="hover:text-gold-dark">Venues</a>
+      </div>
+      <p class="text-[11px] text-ink-light">
+        Crafted with ♥ for the Families of Mir Sabith Raza &amp; Mir Abbas
       </p>
     </div>
   </footer>
 
-  <!-- ==========================================================================
-       INTERACTIVE JAVASCRIPT (COUNTDOWNS, EVENTS, SCROLL CARD, AUDIO, RSVP)
-       ========================================================================== -->
+  <!-- YouTube IFrame Player API -->
+  <script src="https://www.youtube.com/iframe_api"></script>
+
   <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      // ----------------------------------------------------------------------
-      // 1. FLOATING GOLD PARTICLES GENERATOR
-      // ----------------------------------------------------------------------
-      const particlesContainer = document.getElementById("particlesContainer");
-      if (particlesContainer) {
-        const particleCount = 24;
-        for (let i = 0; i < particleCount; i++) {
-          const dot = document.createElement("span");
-          dot.className = "particle";
-          const size = Math.random() * 5 + 2;
-          dot.style.width = `${size}px`;
-          dot.style.height = `${size}px`;
-          dot.style.left = `${Math.random() * 100}%`;
-          dot.style.animationDuration = `${Math.random() * 12 + 10}s`;
-          dot.style.animationDelay = `${Math.random() * 10}s`;
-          particlesContainer.appendChild(dot);
-        }
+    /**
+     * =========================================================================
+     * WEDDING CONFIGURATION (Edit dates, times, or audio window here anytime)
+     * =========================================================================
+     */
+    const WEDDING_CONFIG = {
+      // YouTube Video ID: Ali Kay Sath Hai Zahra Ki Shadi (Mir Hasan Mir)
+      YOUTUBE_VIDEO_ID: "Pr__QtBWnb8",
+      AUDIO_START_SEC: 65,   // 1:05 minutes (65 seconds)
+      AUDIO_END_SEC: 180,    // 3:00 minutes (180 seconds)
+
+      // Event Milestone ISO Timestamps (IST +05:30)
+      HALDI_DATE: "2027-01-15T11:00:00+05:30",
+      SHUKRANA_DATE: "2027-01-16T19:30:00+05:30",
+      NIKAH_DATE: "2027-01-17T11:30:00+05:30"
+    };
+
+    /**
+     * =========================================================================
+     * YOUTUBE AUDIO CONTROLLER (Plays 1:05 to 3:00 & Loops Seamlessly)
+     * =========================================================================
+     */
+    let ytPlayer = null;
+    let isAudioPlaying = false;
+    let playerReady = false;
+    let hasUserUnlockedAudio = false;
+
+    const floatingSoundPill = document.getElementById("floatingSoundPill");
+    const floatingSoundText = document.getElementById("floatingSoundText");
+    const navAudioBtn = document.getElementById("navAudioBtn");
+    const navAudioIcon = document.getElementById("navAudioIcon");
+    const navAudioLabel = document.getElementById("navAudioLabel");
+    const eqVisualizer = document.getElementById("eqVisualizer");
+    const audioToast = document.getElementById("audioToast");
+
+    function updateAudioUI(playing) {
+      isAudioPlaying = playing;
+      if (playing) {
+        floatingSoundText.textContent = "🔊 Playing Recitation";
+        navAudioIcon.textContent = "🔊";
+        navAudioLabel.textContent = "Playing";
+        eqVisualizer.classList.add("eq-playing");
+      } else {
+        floatingSoundText.textContent = "🔇 Tap for Sound";
+        navAudioIcon.textContent = "🔇";
+        navAudioLabel.textContent = "Sound";
+        eqVisualizer.classList.remove("eq-playing");
       }
+    }
 
-      // ----------------------------------------------------------------------
-      // 2. MOBILE NAVIGATION MENU
-      // ----------------------------------------------------------------------
-      const mobileMenuBtn = document.getElementById("mobileMenuBtn");
-      const mobileMenu = document.getElementById("mobileMenu");
-      mobileMenuBtn?.addEventListener("click", () => {
-        mobileMenu.classList.toggle("hidden");
-      });
-      document.querySelectorAll(".mobile-nav-link").forEach(link => {
-        link.addEventListener("click", () => mobileMenu.classList.add("hidden"));
-      });
-
-      // ----------------------------------------------------------------------
-      // 3. LIVE COUNTDOWN TIMER (SWITCHABLE ACROSS NIKAH, SHUKRANA & HALDI)
-      // ----------------------------------------------------------------------
-      const milestoneTargets = {
-        nikah: {
-          date: new Date(WEDDING_CONFIG.nikahISO).getTime(),
-          label: "Counting Down to Nikah-e-Mubarak • Narsipura, Karnataka"
+    function onYouTubeIframeAPIReady() {
+      ytPlayer = new YT.Player("yt-player", {
+        height: "200",
+        width: "200",
+        videoId: WEDDING_CONFIG.YOUTUBE_VIDEO_ID,
+        playerVars: {
+          autoplay: 1,
+          mute: 1,
+          controls: 0,
+          disablekb: 1,
+          fs: 0,
+          modestbranding: 1,
+          playsinline: 1,
+          rel: 0,
+          start: WEDDING_CONFIG.AUDIO_START_SEC,
+          end: WEDDING_CONFIG.AUDIO_END_SEC,
+          origin: window.location.origin
         },
-        shukrana: {
-          date: new Date(WEDDING_CONFIG.shukranaISO).getTime(),
-          label: "Counting Down to Mehfil-e-Shukrana • Alipur, Karnataka"
-        },
-        haldi: {
-          date: new Date(WEDDING_CONFIG.haldiISO).getTime(),
-          label: "Counting Down to Haldi Ceremony • Alipur, Karnataka"
+        events: {
+          onReady: onPlayerReady,
+          onStateChange: onPlayerStateChange
         }
-      };
-
-      let activeMilestoneKey = "nikah";
-      const cdDays = document.getElementById("cd-days");
-      const cdHours = document.getElementById("cd-hours");
-      const cdMins = document.getElementById("cd-mins");
-      const cdSecs = document.getElementById("cd-secs");
-      const countdownTitle = document.getElementById("countdownTitle");
-
-      function updateCountdown() {
-        const now = Date.now();
-        const target = milestoneTargets[activeMilestoneKey].date;
-        const diff = Math.max(0, target - now);
-
-        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
-        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
-        const mins = Math.floor((diff / (1000 * 60)) % 60);
-        const secs = Math.floor((diff / 1000) % 60);
-
-        cdDays.textContent = String(days).padStart(2, "0");
-        cdHours.textContent = String(hours).padStart(2, "0");
-        cdMins.textContent = String(mins).padStart(2, "0");
-        cdSecs.textContent = String(secs).padStart(2, "0");
-      }
-
-      document.querySelectorAll(".countdown-tab").forEach(btn => {
-        btn.addEventListener("click", () => {
-          document.querySelectorAll(".countdown-tab").forEach(b => {
-            b.classList.remove("active", "bg-antiqueGold-400", "text-emeraldRoyal-950", "font-bold");
-            b.classList.add("text-antiqueGold-200");
-          });
-          btn.classList.add("active", "bg-antiqueGold-400", "text-emeraldRoyal-950", "font-bold");
-          btn.classList.remove("text-antiqueGold-200");
-
-          activeMilestoneKey = btn.dataset.target;
-          countdownTitle.textContent = milestoneTargets[activeMilestoneKey].label;
-          updateCountdown();
-        });
       });
+    }
 
-      updateCountdown();
-      setInterval(updateCountdown, 1000);
+    function onPlayerReady(event) {
+      playerReady = true;
+      event.target.seekTo(WEDDING_CONFIG.AUDIO_START_SEC, true);
+      event.target.mute();
+      event.target.playVideo();
+    }
 
-      // ----------------------------------------------------------------------
-      // 4. INTERACTIVE PULL-TO-REVEAL / WAX SEAL INVITATION SCROLL
-      // ----------------------------------------------------------------------
-      const scrollClosedCover = document.getElementById("scrollClosedCover");
-      const scrollParchment = document.getElementById("scrollParchment");
-      const openScrollBtn = document.getElementById("openScrollBtn");
-      const pullTasselBtn = document.getElementById("pullTasselBtn");
-      const closeScrollBtn = document.getElementById("closeScrollBtn");
-
-      function openRoyalScroll() {
-        scrollClosedCover.classList.add("hidden");
-        scrollParchment.classList.add("is-open");
-      }
-
-      function closeRoyalScroll() {
-        scrollParchment.classList.remove("is-open");
-        setTimeout(() => {
-          scrollClosedCover.classList.remove("hidden");
-        }, 450);
-      }
-
-      openScrollBtn?.addEventListener("click", openRoyalScroll);
-      pullTasselBtn?.addEventListener("click", openRoyalScroll);
-      closeScrollBtn?.addEventListener("click", closeRoyalScroll);
-
-      // ----------------------------------------------------------------------
-      // 5. RENDER CELEBRATION EVENTS & FILTERING
-      // ----------------------------------------------------------------------
-      const eventsGrid = document.getElementById("eventsGrid");
-
-      function renderEvents(filterCity = "all") {
-        if (!eventsGrid) return;
-        const filtered = filterCity === "all"
-          ? WEDDING_CONFIG.events
-          : WEDDING_CONFIG.events.filter(ev => ev.city.toLowerCase().includes(filterCity.toLowerCase()));
-
-        eventsGrid.innerHTML = filtered.map(ev => `
-          <article class="royal-frame rounded-3xl bg-gradient-to-b from-emeraldRoyal-900/90 via-emeraldRoyal-950 to-burgundyRoyal-950/75 p-7 sm:p-8 shadow-royalCard flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1.5">
-            <div>
-              <!-- Top Event Number & Badge -->
-              <div class="flex items-center justify-between gap-2 mb-5">
-                <span class="font-cinzel text-3xl font-bold text-antiqueGold-400/45">${ev.number}</span>
-                <span class="px-3 py-1 rounded-full bg-antiqueGold-400/15 border border-antiqueGold-400/40 font-cinzel text-[10px] tracking-[0.2em] uppercase text-antiqueGold-300">
-                  ${ev.badge}
-                </span>
-              </div>
-
-              <!-- Arabic & English Event Title -->
-              <p class="font-amiri text-2xl text-antiqueGold-300 mb-1">${ev.arabicTitle}</p>
-              <h3 class="font-cinzel text-2xl font-bold gold-foil-text mb-2">${ev.title}</h3>
-              <p class="font-cinzel text-xs tracking-[0.2em] uppercase text-antiqueGold-200 mb-5">
-                <i class="fa-solid fa-location-dot text-antiqueGold-400 mr-1.5"></i> ${ev.city}
-              </p>
-
-              <p class="font-cormorant text-lg text-ivoryCream/85 leading-relaxed mb-6">
-                ${ev.description}
-              </p>
-
-              <!-- Details List -->
-              <div class="space-y-3 text-xs sm:text-sm border-t border-antiqueGold-400/20 pt-5 mb-6">
-                <div class="flex items-start gap-3">
-                  <i class="fa-regular fa-calendar text-antiqueGold-400 mt-1"></i>
-                  <div>
-                    <span class="block font-cinzel text-[10px] uppercase tracking-wider text-antiqueGold-300">Date</span>
-                    <span class="text-ivoryCream font-medium">${ev.dateDisplay}</span>
-                  </div>
-                </div>
-                <div class="flex items-start gap-3">
-                  <i class="fa-regular fa-clock text-antiqueGold-400 mt-1"></i>
-                  <div>
-                    <span class="block font-cinzel text-[10px] uppercase tracking-wider text-antiqueGold-300">Timing</span>
-                    <span class="text-ivoryCream/90">${ev.timeDisplay}</span>
-                  </div>
-                </div>
-                <div class="flex items-start gap-3">
-                  <i class="fa-solid fa-landmark text-antiqueGold-400 mt-1"></i>
-                  <div>
-                    <span class="block font-cinzel text-[10px] uppercase tracking-wider text-antiqueGold-300">Venue</span>
-                    <span class="text-ivoryCream/90">${ev.venueName}</span>
-                  </div>
-                </div>
-                <div class="flex items-start gap-3">
-                  <i class="fa-solid fa-shirt text-antiqueGold-400 mt-1"></i>
-                  <div>
-                    <span class="block font-cinzel text-[10px] uppercase tracking-wider text-antiqueGold-300">Attire Note</span>
-                    <span class="text-ivoryCream/80">${ev.dressCode}</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Google Maps Button -->
-            <a
-              href="${ev.mapQuery}"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="w-full py-3 px-4 rounded-full border border-antiqueGold-400/60 bg-antiqueGold-400/10 hover:bg-antiqueGold-400 hover:text-emeraldRoyal-950 text-antiqueGold-200 font-cinzel font-semibold text-xs tracking-[0.18em] uppercase text-center transition-all"
-            >
-              <i class="fa-solid fa-map-location-dot mr-2"></i> View on Google Maps
-            </a>
-          </article>
-        `).join("");
-      }
-
-      renderEvents("all");
-
-      document.querySelectorAll(".event-filter-btn").forEach(btn => {
-        btn.addEventListener("click", () => {
-          document.querySelectorAll(".event-filter-btn").forEach(b => {
-            b.classList.remove("active", "bg-antiqueGold-400", "text-emeraldRoyal-950", "font-bold");
-            b.classList.add("text-antiqueGold-200");
-          });
-          btn.classList.add("active", "bg-antiqueGold-400", "text-emeraldRoyal-950", "font-bold");
-          btn.classList.remove("text-antiqueGold-200");
-          renderEvents(btn.dataset.filter);
-        });
-      });
-
-      // ----------------------------------------------------------------------
-      // 6. INTERACTIVE JOURNEY MAP SWITCHER (ALIPUR <-> NARSIPURA)
-      // ----------------------------------------------------------------------
-      const journeyMapIframe = document.getElementById("journeyMapIframe");
-      const mapLocations = {
-        alipur: "https://maps.google.com/maps?q=Alipur,Karnataka,India&t=&z=13&ie=UTF8&iwloc=&output=embed",
-        narsipura: "https://maps.google.com/maps?q=Narsipura,Karnataka,India&t=&z=13&ie=UTF8&iwloc=&output=embed"
-      };
-
-      document.querySelectorAll(".map-switch-btn").forEach(btn => {
-        btn.addEventListener("click", () => {
-          document.querySelectorAll(".map-switch-btn").forEach(b => {
-            b.classList.remove("active", "bg-antiqueGold-400", "text-emeraldRoyal-950", "font-bold");
-            b.classList.add("border", "border-antiqueGold-400/40", "text-antiqueGold-200");
-          });
-          btn.classList.add("active", "bg-antiqueGold-400", "text-emeraldRoyal-950", "font-bold");
-          btn.classList.remove("border", "border-antiqueGold-400/40", "text-antiqueGold-200");
-
-          const loc = btn.dataset.map;
-          if (journeyMapIframe && mapLocations[loc]) {
-            journeyMapIframe.src = mapLocations[loc];
-          }
-        });
-      });
-
-      // ----------------------------------------------------------------------
-      // 7. RSVP FORM & LOCAL STORAGE PERSISTENCE
-      // ----------------------------------------------------------------------
-      const rsvpForm = document.getElementById("rsvpForm");
-      const rsvpReceipt = document.getElementById("rsvpReceipt");
-      const rsvpReceiptSummary = document.getElementById("rsvpReceiptSummary");
-      const resetRsvpBtn = document.getElementById("resetRsvpBtn");
-
-      function showReceipt(data) {
-        rsvpForm.classList.add("hidden");
-        rsvpReceipt.classList.remove("hidden");
-        const eventsList = data.events.length ? data.events.join(", ") : "All Celebrations";
-        rsvpReceiptSummary.innerHTML = `
-          Thank you, <strong class="text-antiqueGold-300">${data.name}</strong> (${data.guests} ${data.guests === "1" ? "Guest" : "Guests"}).<br/>
-          Status: <strong>${data.status}</strong> &bull; Events: <span class="text-antiqueGold-200">${eventsList}</span>.
-        `;
-      }
-
-      // Check existing saved RSVP
-      try {
-        const savedRsvp = localStorage.getItem("mashiyat_anushe_rsvp");
-        if (savedRsvp) {
-          showReceipt(JSON.parse(savedRsvp));
+    function onPlayerStateChange(event) {
+      // Loop back to 1:05 (65s) if video ends or reaches 3:00 (180s)
+      if (event.data === YT.PlayerState.ENDED) {
+        ytPlayer.seekTo(WEDDING_CONFIG.AUDIO_START_SEC, true);
+        if (hasUserUnlockedAudio && isAudioPlaying) {
+          ytPlayer.playVideo();
         }
-      } catch (e) {
-        // Ignore storage errors in restricted iframes
       }
+    }
 
-      rsvpForm?.addEventListener("submit", (e) => {
+    // High-precision interval check to enforce 1:05 -> 3:00 loop boundary
+    setInterval(() => {
+      if (!playerReady || !ytPlayer || typeof ytPlayer.getCurrentTime !== "function") return;
+      const currentSec = ytPlayer.getCurrentTime();
+      if (currentSec >= WEDDING_CONFIG.AUDIO_END_SEC || currentSec < WEDDING_CONFIG.AUDIO_START_SEC - 1) {
+        ytPlayer.seekTo(WEDDING_CONFIG.AUDIO_START_SEC, true);
+        if (isAudioPlaying) {
+          ytPlayer.playVideo();
+        }
+      }
+    }, 250);
+
+    function startUnmutedAudio() {
+      if (!playerReady || !ytPlayer) return;
+      hasUserUnlockedAudio = true;
+      const cur = ytPlayer.getCurrentTime();
+      if (cur < WEDDING_CONFIG.AUDIO_START_SEC || cur >= WEDDING_CONFIG.AUDIO_END_SEC) {
+        ytPlayer.seekTo(WEDDING_CONFIG.AUDIO_START_SEC, true);
+      }
+      ytPlayer.unMute();
+      ytPlayer.setVolume(85);
+      ytPlayer.playVideo();
+      updateAudioUI(true);
+
+      // Show brief track info toast
+      audioToast.classList.remove("hidden");
+      setTimeout(() => {
+        audioToast.classList.add("hidden");
+      }, 4200);
+    }
+
+    function toggleAudioPlayback() {
+      if (!playerReady || !ytPlayer) return;
+      if (!isAudioPlaying) {
+        startUnmutedAudio();
+      } else {
+        ytPlayer.pauseVideo();
+        updateAudioUI(false);
+      }
+    }
+
+    floatingSoundPill.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleAudioPlayback();
+    });
+
+    navAudioBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleAudioPlayback();
+    });
+
+    // Auto-unlock audio on first user interaction anywhere on the page
+    function handleFirstInteraction() {
+      if (!hasUserUnlockedAudio && playerReady) {
+        startUnmutedAudio();
+      }
+      document.removeEventListener("click", handleFirstInteraction);
+      document.removeEventListener("touchstart", handleFirstInteraction);
+      document.removeEventListener("keydown", handleFirstInteraction);
+    }
+    document.addEventListener("click", handleFirstInteraction, { passive: true });
+    document.addEventListener("touchstart", handleFirstInteraction, { passive: true });
+    document.addEventListener("keydown", handleFirstInteraction, { passive: true });
+
+    /**
+     * =========================================================================
+     * 3-CARD LIVE MILESTONE COUNTDOWNS
+     * =========================================================================
+     */
+    function updateCountdownCard(targetIso, prefix) {
+      const target = new Date(targetIso).getTime();
+      const now = Date.now();
+      const diff = Math.max(0, target - now);
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      const secs = Math.floor((diff / 1000) % 60);
+
+      document.getElementById(`${prefix}-days`).textContent = String(days).padStart(2, "0");
+      document.getElementById(`${prefix}-hours`).textContent = String(hours).padStart(2, "0");
+      document.getElementById(`${prefix}-mins`).textContent = String(mins).padStart(2, "0");
+      document.getElementById(`${prefix}-secs`).textContent = String(secs).padStart(2, "0");
+    }
+
+    function tickAllCountdowns() {
+      updateCountdownCard(WEDDING_CONFIG.HALDI_DATE, "cd1");
+      updateCountdownCard(WEDDING_CONFIG.SHUKRANA_DATE, "cd2");
+      updateCountdownCard(WEDDING_CONFIG.NIKAH_DATE, "cd3");
+    }
+    tickAllCountdowns();
+    setInterval(tickAllCountdowns, 1000);
+
+    /**
+     * =========================================================================
+     * PULL-TASSEL SAVE THE DATE SCROLL & WAX SEAL INVITATION
+     * =========================================================================
+     */
+    const tasselBtn = document.getElementById("tasselBtn");
+    const scrollParchment = document.getElementById("scrollParchment");
+    const tasselHint = document.getElementById("tasselHint");
+
+    tasselBtn.addEventListener("click", () => {
+      const isOpen = scrollParchment.classList.toggle("open");
+      tasselHint.textContent = isOpen ? "↺ Roll it up again" : "↓ Pull the tassel down";
+    });
+
+    const waxSealBtn = document.getElementById("waxSealBtn");
+    const sealPrompt = document.getElementById("sealPrompt");
+    const invitationBody = document.getElementById("invitationBody");
+    const resealBtn = document.getElementById("resealBtn");
+
+    waxSealBtn.addEventListener("click", () => {
+      sealPrompt.classList.add("hidden");
+      invitationBody.classList.add("revealed");
+    });
+
+    resealBtn.addEventListener("click", () => {
+      invitationBody.classList.remove("revealed");
+      sealPrompt.classList.remove("hidden");
+    });
+
+    /**
+     * =========================================================================
+     * COPY ADDRESS & RSVP FORM HANDLERS
+     * =========================================================================
+     */
+    document.querySelectorAll(".copy-addr-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const text = btn.getAttribute("data-copy");
+        navigator.clipboard?.writeText(text);
+        const orig = btn.textContent;
+        btn.textContent = "Copied!";
+        setTimeout(() => { btn.textContent = orig; }, 1800);
+      });
+    });
+
+    const rsvpForm = document.getElementById("rsvpForm");
+    const rsvpReceipt = document.getElementById("rsvpReceipt");
+    const receiptSummary = document.getElementById("receiptSummary");
+    const resetRsvpBtn = document.getElementById("resetRsvpBtn");
+
+    if (rsvpForm) {
+      rsvpForm.addEventListener("submit", (e) => {
         e.preventDefault();
         const name = document.getElementById("guestName").value.trim();
-        const phone = document.getElementById("guestPhone").value.trim();
-        const guests = document.getElementById("guestCount").value;
-        const status = document.getElementById("attendanceStatus").value;
-        const message = document.getElementById("guestMessage").value.trim();
-        const events = Array.from(document.querySelectorAll('input[name="eventsAttending"]:checked')).map(el => el.value);
-
-        const payload = { name, phone, guests, status, events, message, submittedAt: new Date().toISOString() };
-        try {
-          localStorage.setItem("mashiyat_anushe_rsvp", JSON.stringify(payload));
-        } catch (err) {}
-
-        showReceipt(payload);
+        const count = document.getElementById("guestCount").value;
+        const eventChoice = document.getElementById("guestEvent").value;
+        receiptSummary.textContent = `Thank you, ${name}. Your RSVP for ${count} (${eventChoice}) has been recorded with warm prayers.`;
+        rsvpForm.classList.add("hidden");
+        rsvpReceipt.classList.remove("hidden");
       });
+    }
 
-      resetRsvpBtn?.addEventListener("click", () => {
+    if (resetRsvpBtn) {
+      resetRsvpBtn.addEventListener("click", () => {
         rsvpReceipt.classList.add("hidden");
         rsvpForm.classList.remove("hidden");
       });
+    }
 
-      // ----------------------------------------------------------------------
-      // 8. SYNTHESIZED AMBIENT ROYAL TANPURA / CHIME AUDIO (WEB AUDIO API)
-      // ----------------------------------------------------------------------
-      let audioCtx = null;
-      let isPlaying = false;
-      let droneNodes = [];
-      const audioToggleBtn = document.getElementById("audioToggleBtn");
-      const audioIcon = document.getElementById("audioIcon");
-      const audioLabel = document.getElementById("audioLabel");
-
-      function startAmbientDrone() {
-        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
-        if (!AudioContextClass) return;
-        audioCtx = new AudioContextClass();
-
-        // Warm royal Sa-Pa-Sa harmonic drone (D3, A3, D4)
-        const freqs = [146.83, 220.00, 293.66];
-        const masterGain = audioCtx.createGain();
-        masterGain.gain.setValueAtTime(0.001, audioCtx.currentTime);
-        masterGain.gain.exponentialRampToValueAtTime(0.045, audioCtx.currentTime + 2.0);
-        masterGain.connect(audioCtx.destination);
-
-        freqs.forEach((f, idx) => {
-          const osc = audioCtx.createOscillator();
-          const filter = audioCtx.createBiquadFilter();
-          osc.type = idx === 1 ? "triangle" : "sine";
-          osc.frequency.setValueAtTime(f, audioCtx.currentTime);
-
-          filter.type = "lowpass";
-          filter.frequency.setValueAtTime(520, audioCtx.currentTime);
-
-          osc.connect(filter);
-          filter.connect(masterGain);
-          osc.start();
-          droneNodes.push(osc);
-        });
-
-        isPlaying = true;
-        audioIcon.className = "fa-solid fa-volume-high text-antiqueGold-300";
-        audioLabel.textContent = "Playing";
-      }
-
-      function stopAmbientDrone() {
-        droneNodes.forEach(osc => {
-          try { osc.stop(); } catch (e) {}
-        });
-        droneNodes = [];
-        if (audioCtx) {
-          audioCtx.close();
-          audioCtx = null;
-        }
-        isPlaying = false;
-        audioIcon.className = "fa-solid fa-volume-xmark text-antiqueGold-400";
-        audioLabel.textContent = "Ambient";
-      }
-
-      audioToggleBtn?.addEventListener("click", () => {
-        if (isPlaying) {
-          stopAmbientDrone();
-        } else {
-          startAmbientDrone();
+    // Smooth section reveal on scroll
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
         }
       });
-    });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll(".reveal-section").forEach((sec) => observer.observe(sec));
   </script>
 </body>
 </html>
