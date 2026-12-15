@@ -89,12 +89,10 @@
         radial-gradient(circle at 50% 95%, rgba(253, 224, 71, 0.20) 0%, transparent 55%);
     }
 
-    /* Subtle Floral & Islamic Geometric Watermark */
     .arabesque-bg {
       background-image: url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23E11D48' stroke-opacity='0.06' stroke-width='1'%3E%3Cpath d='M60 0L74.14 25.86L100 20L94.14 45.86L120 60L94.14 74.14L100 100L74.14 94.14L60 120L45.86 94.14L20 100L25.86 74.14L0 60L25.86 45.86L20 20L45.86 25.86Z'/%3E%3Ccircle cx='60' cy='60' r='22' stroke='%23F59E0B' stroke-opacity='0.09'/%3E%3Ccircle cx='60' cy='60' r='8'/%3E%3C/g%3E%3C/svg%3E");
     }
 
-    /* Shimmering Crimson-Gold-Rose Gradient Text */
     @keyframes foilShimmer {
       0% { background-position: 0% 50%; }
       50% { background-position: 100% 50%; }
@@ -110,7 +108,6 @@
       background-clip: text;
     }
 
-    /* Mughal Arch Container with Rose, Crimson & Saffron Border Glow */
     .mughal-arch {
       border-radius: 9999px 9999px 28px 28px;
       border: 2px solid rgba(225, 29, 72, 0.32);
@@ -131,7 +128,6 @@
         inset 0 0 0 7.5px rgba(225, 29, 72, 0.42);
     }
 
-    /* Festive Royal Card */
     .royal-card {
       background: linear-gradient(145deg, rgba(255, 253, 251, 0.95) 0%, rgba(255, 241, 235, 0.92) 60%, rgba(254, 243, 199, 0.65) 100%);
       border: 1px solid rgba(225, 29, 72, 0.24);
@@ -152,7 +148,6 @@
       pointer-events: none;
     }
 
-    /* Frosted Rose-Gold Glass Pill Nav */
     .glass-nav {
       background: rgba(255, 249, 245, 0.86);
       backdrop-filter: blur(16px);
@@ -161,7 +156,6 @@
       box-shadow: 0 10px 32px rgba(159, 18, 57, 0.12);
     }
 
-    /* Ambient Gentle Float */
     @keyframes gentleFloat {
       0%, 100% { transform: translateY(0px); }
       50% { transform: translateY(-7px); }
@@ -170,7 +164,6 @@
       animation: gentleFloat 4.5s ease-in-out infinite;
     }
 
-    /* Pulse Glow Ring */
     @keyframes pulseHalo {
       0%, 100% { box-shadow: 0 0 0 0 rgba(225, 29, 72, 0.35), 0 0 20px rgba(245, 158, 11, 0.25); }
       50% { box-shadow: 0 0 0 12px rgba(225, 29, 72, 0), 0 0 32px rgba(244, 114, 182, 0.45); }
@@ -179,7 +172,6 @@
       animation: pulseHalo 3s infinite;
     }
 
-    /* Pull-to-Reveal Scroll */
     .scroll-parchment {
       max-height: 0;
       opacity: 0;
@@ -187,13 +179,12 @@
       transition: max-height 0.9s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.6s ease, padding 0.6s ease;
     }
     .scroll-parchment.open {
-      max-height: 680px;
+      max-height: 760px;
       opacity: 1;
       padding-top: 2rem;
       padding-bottom: 2rem;
     }
 
-    /* Tassel Sway Animation */
     @keyframes sway {
       0%, 100% { transform: rotate(-3deg); }
       50% { transform: rotate(3deg); }
@@ -203,7 +194,6 @@
       animation: sway 3s ease-in-out infinite;
     }
 
-    /* Wax Seal Stamp */
     .wax-seal {
       background: radial-gradient(circle at 30% 28%, #F43F5E 0%, #BE123C 52%, #881337 100%);
       box-shadow:
@@ -218,7 +208,6 @@
       box-shadow: 0 16px 36px rgba(159, 18, 57, 0.52), 0 0 28px rgba(245, 158, 11, 0.48);
     }
 
-    /* Envelope Flap Reveal */
     .invitation-body {
       display: none;
       animation: fadeUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
@@ -231,7 +220,6 @@
       to { opacity: 1; transform: translateY(0) scale(1); }
     }
 
-    /* Equalizer Bars for Audio Pill */
     @keyframes eqBar {
       0%, 100% { height: 4px; }
       50% { height: 15px; }
@@ -240,7 +228,6 @@
     .eq-playing .bar-2 { animation: eqBar 0.55s ease-in-out infinite 0.15s; }
     .eq-playing .bar-3 { animation: eqBar 0.85s ease-in-out infinite 0.3s; }
 
-    /* Reveal on Scroll */
     .reveal-section {
       opacity: 0;
       transform: translateY(26px);
@@ -308,11 +295,13 @@
 
       <!-- Mughal Arch Hero Frame -->
       <div class="mughal-arch max-w-2xl mx-auto px-6 sm:px-14 pt-14 pb-12 sm:pt-20 sm:pb-16 relative">
-        <!-- Top Rose & Gold Crest Emblem -->
-        <div class="w-14 h-14 mx-auto mb-5 rounded-full bg-gradient-to-br from-rose-100 via-amber-100 to-pink-100 border border-rose-300 flex items-center justify-center text-crimson shadow-sm animate-float pulse-halo">
-          <svg class="w-7 h-7 text-rosepetal" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M12 2C9.5 4.2 8 6.8 8 9.5C8 11.4 9.2 13 11 13.7V16.5C9.3 15.8 7.2 16.2 6 17.5C7.8 18.2 9.8 18 11 17V22H13V17C14.2 18 16.2 18.2 18 17.5C16.8 16.2 14.7 15.8 13 16.5V13.7C14.8 13 16 11.4 16 9.5C16 6.8 14.5 4.2 12 2Z" />
-          </svg>
+        <!-- Couple Artwork Banner inside Arch -->
+        <div class="w-44 h-44 sm:w-52 sm:h-52 mx-auto mb-6 rounded-full p-1.5 bg-gradient-to-tr from-rosepetal via-saffron to-pink-400 shadow-royal animate-float">
+          <img
+            src="./images (2).jpg"
+            alt="Muslim wedding couple standing together under an ornate arch with pink roses"
+            class="w-full h-full object-cover object-top rounded-full border-4 border-ivory-card"
+          />
         </div>
 
         <p class="font-editorial italic text-lg sm:text-xl text-ink-muted mb-3">
@@ -372,7 +361,7 @@
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <!-- Milestone 1: Haldi (Saffron Yellow Accent) -->
+        <!-- Milestone 1: Haldi -->
         <div class="royal-card rounded-2xl p-6 text-center transition-transform hover:-translate-y-1.5">
           <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 text-saffron-deep text-[11px] font-bold uppercase tracking-wider mb-3 border border-amber-300/60">
             <span>1</span> • <span>Rasm-e-Haldi</span>
@@ -401,7 +390,7 @@
           </div>
         </div>
 
-        <!-- Milestone 2: Shukrana (Rose Pink Accent) -->
+        <!-- Milestone 2: Shukrana -->
         <div class="royal-card rounded-2xl p-6 text-center transition-transform hover:-translate-y-1.5">
           <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-pink-100 text-rosepetal-deep text-[11px] font-bold uppercase tracking-wider mb-3 border border-pink-300/60">
             <span>2</span> • <span>Shukrana</span>
@@ -430,7 +419,7 @@
           </div>
         </div>
 
-        <!-- Milestone 3: Nikah-e-Mubarak (Royal Crimson Accent) -->
+        <!-- Milestone 3: Nikah-e-Mubarak -->
         <div class="royal-card rounded-2xl p-6 text-center transition-transform hover:-translate-y-1.5 ring-1 ring-rose-300">
           <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-rose-100 text-crimson text-[11px] font-bold uppercase tracking-wider mb-3 border border-rose-300/70">
             <span>3</span> • <span>Main Union</span>
@@ -465,6 +454,14 @@
   <!-- BLESSINGS & FAMILIES INVITATION SECTION -->
   <section class="py-12 sm:py-16 px-4 reveal-section">
     <div class="max-w-3xl mx-auto royal-card rounded-3xl p-8 sm:p-12 text-center">
+      <div class="w-24 h-24 mx-auto mb-4 rounded-2xl overflow-hidden border-2 border-rose-300/80 shadow-md bg-ivory-card">
+        <img
+          src="./images (1).jpg"
+          alt="Muslim couple wedding illustration"
+          class="w-full h-full object-cover"
+        />
+      </div>
+
       <p class="uppercase tracking-[0.26em] text-xs font-semibold text-saffron-deep mb-3">
         ✦ Blessings &amp; Invitation ✦
       </p>
@@ -576,22 +573,29 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
-          <div class="rounded-2xl bg-gradient-to-br from-rose-50/90 via-ivory-card to-amber-50/75 border border-rose-300/70 p-6">
-            <span class="inline-block px-3 py-1 rounded-full bg-gradient-to-r from-crimson to-rosepetal text-white text-xs font-semibold mb-3 shadow-sm">
-              Nikah Ceremony • 11:30 AM
-            </span>
-            <h3 class="font-serif text-2xl font-bold text-ink mb-2">Nikah-e-Mubarak</h3>
-            <p class="text-sm text-ink-muted leading-relaxed mb-4">
-              Join us in prayers as <strong class="text-crimson">Mir Mashiyat Abbas</strong> and <strong class="text-crimson">Anushe Zainab</strong> unite in the sacred bond of Nikah in Narsipura.
-            </p>
-            <p class="text-xs font-semibold text-saffron-deep">Followed by Royal Wedding Feast (Dawat-e-Walima / Lunch)</p>
+          <div class="rounded-2xl overflow-hidden border border-rose-300/70 shadow-md bg-ivory-card">
+            <img
+              src="./images.jpg"
+              alt="Muslim bride and groom walking along a floral wedding aisle with lanterns"
+              class="w-full h-64 object-cover object-top"
+            />
+            <div class="p-6 bg-gradient-to-br from-rose-50/90 via-ivory-card to-amber-50/75">
+              <span class="inline-block px-3 py-1 rounded-full bg-gradient-to-r from-crimson to-rosepetal text-white text-xs font-semibold mb-3 shadow-sm">
+                Nikah Ceremony • 11:30 AM
+              </span>
+              <h3 class="font-serif text-2xl font-bold text-ink mb-2">Nikah-e-Mubarak</h3>
+              <p class="text-sm text-ink-muted leading-relaxed mb-3">
+                Join us in prayers as <strong class="text-crimson">Mir Mashiyat Abbas</strong> and <strong class="text-crimson">Anushe Zainab</strong> unite in the sacred bond of Nikah in Narsipura.
+              </p>
+              <p class="text-xs font-semibold text-saffron-deep">Followed by Royal Wedding Feast (Dawat-e-Walima / Lunch)</p>
+            </div>
           </div>
 
-          <div class="rounded-2xl bg-gradient-to-br from-pink-100/60 via-rose-50/80 to-amber-100/60 border border-rose-200 p-6 text-center">
+          <div class="rounded-2xl bg-gradient-to-br from-pink-100/60 via-rose-50/80 to-amber-100/60 border border-rose-200 p-6 sm:p-8 text-center">
             <p class="font-arabic text-2xl text-crimson mb-2" dir="rtl">
               بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
             </p>
-            <p class="font-editorial italic text-base text-ink-muted mb-4">
+            <p class="font-editorial italic text-base text-ink-muted mb-5">
               “May Allah bless you both, shower His blessings upon you, and unite you in goodness.”
             </p>
             <a href="https://www.google.com/maps/search/?api=1&query=Narsipura+Karnataka" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-crimson via-rosepetal to-saffron-deep text-white text-xs font-semibold uppercase tracking-wider hover:opacity-95 transition-opacity shadow-md">
@@ -618,9 +622,13 @@
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-10">
         <!-- Groom Arch Card -->
-        <div class="mughal-arch px-7 pt-12 pb-10 text-center">
-          <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-br from-amber-100 to-rose-100 border border-amber-400/60 flex items-center justify-center font-serif text-xl font-bold text-saffron-deep shadow-sm animate-float">
-            MA
+        <div class="mughal-arch px-7 pt-10 pb-10 text-center">
+          <div class="w-28 h-28 mx-auto mb-4 rounded-full p-1 bg-gradient-to-tr from-saffron to-rosepetal shadow-md">
+            <img
+              src="./images.jpg"
+              alt="Groom Mir Mashiyat Abbas portrait"
+              class="w-full h-full object-cover object-[36%_18%] rounded-full border-2 border-ivory-card"
+            />
           </div>
           <p class="uppercase tracking-[0.25em] text-[11px] font-bold text-saffron-deep mb-2">
             The Groom
@@ -636,9 +644,13 @@
         </div>
 
         <!-- Bride Arch Card -->
-        <div class="mughal-arch px-7 pt-12 pb-10 text-center">
-          <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-br from-pink-100 to-rose-100 border border-rose-400/60 flex items-center justify-center font-serif text-xl font-bold text-crimson shadow-sm animate-float">
-            AZ
+        <div class="mughal-arch px-7 pt-10 pb-10 text-center">
+          <div class="w-28 h-28 mx-auto mb-4 rounded-full p-1 bg-gradient-to-tr from-rosepetal to-amber-400 shadow-md">
+            <img
+              src="./images (2).jpg"
+              alt="Bride Anushe Zainab portrait"
+              class="w-full h-full object-cover object-[56%_24%] rounded-full border-2 border-ivory-card"
+            />
           </div>
           <p class="uppercase tracking-[0.25em] text-[11px] font-bold text-rosepetal mb-2">
             The Bride
@@ -674,13 +686,18 @@
 
           <!-- Unrolling Parchment -->
           <div id="scrollParchment" class="scroll-parchment bg-gradient-to-b from-ivory-card via-rose-50/50 to-amber-50/50 border-x border-rose-200 px-5 text-center shadow-inner">
+            <img
+              src="./download.jpg"
+              alt="Muslim couple seated on a floral decorated swing"
+              class="w-32 h-32 mx-auto mb-3 object-contain rounded-xl"
+            />
             <p class="text-xs uppercase tracking-[0.25em] text-rosepetal font-bold mb-1">Sunday</p>
             <p class="font-display text-4xl font-bold festive-foil-text my-1">17</p>
             <p class="font-serif text-lg font-semibold text-ink uppercase tracking-widest">January 2027</p>
-            <div class="my-3 text-saffron-deep">◆</div>
+            <div class="my-2 text-saffron-deep">◆</div>
             <p class="font-serif text-base font-bold text-ink">Nikah-e-Mubarak</p>
             <p class="text-xs text-ink-muted mt-1">Narsipura, Karnataka • India</p>
-            <p class="text-[11px] text-crimson font-medium mt-3">Haldi &amp; Shukrana at Alipur</p>
+            <p class="text-[11px] text-crimson font-medium mt-2">Haldi &amp; Shukrana at Alipur</p>
           </div>
 
           <div class="h-4 rounded-full bg-gradient-to-r from-saffron-deep via-amber-300 to-saffron-deep shadow-md border border-amber-500/40"></div>
@@ -726,6 +743,11 @@
 
         <!-- Revealed Invitation Card -->
         <div id="invitationBody" class="invitation-body text-center border-t border-rose-200 pt-5">
+          <img
+            src="./images (2).jpg"
+            alt="Couple wedding portrait inside invitation"
+            class="w-full h-36 object-cover object-center rounded-xl mb-4 border border-rose-200"
+          />
           <p class="text-xs uppercase tracking-[0.25em] text-saffron-deep font-bold mb-2">
             ✦ Bismillah ✦
           </p>
@@ -851,11 +873,6 @@
   <script src="https://www.youtube.com/iframe_api"></script>
 
   <script>
-    /**
-     * =========================================================================
-     * WEDDING CONFIGURATION
-     * =========================================================================
-     */
     const WEDDING_CONFIG = {
       YOUTUBE_VIDEO_ID: "Pr__QtBWnb8",
       AUDIO_START_SEC: 65,   // 1:05 minutes
@@ -866,11 +883,7 @@
       NIKAH_DATE: "2027-01-17T11:30:00+05:30"
     };
 
-    /**
-     * =========================================================================
-     * FALLING ROSE FLOWERS & PETALS ENGINE (Shattering Top to Bottom)
-     * =========================================================================
-     */
+    // Falling Rose Flowers & Petals Cascade
     (function initRosePetalCascade() {
       const canvas = document.getElementById("rosePetalCanvas");
       if (!canvas) return;
@@ -885,11 +898,11 @@
       });
 
       const palettes = [
-        { main: "#E11D48", highlight: "#FB7185", shadow: "#9F1239" }, // Crimson Red Rose
-        { main: "#F43F5E", highlight: "#FDA4AF", shadow: "#BE123C" }, // Deep Pink Rose
-        { main: "#F472B6", highlight: "#FBCFE8", shadow: "#DB2777" }, // Blush Rose Pink
-        { main: "#F59E0B", highlight: "#FDE68A", shadow: "#D97706" }, // Marigold Saffron Yellow
-        { main: "#EC4899", highlight: "#F9A8D4", shadow: "#9D174D" }  // Magenta Rose
+        { main: "#E11D48", highlight: "#FB7185", shadow: "#9F1239" },
+        { main: "#F43F5E", highlight: "#FDA4AF", shadow: "#BE123C" },
+        { main: "#F472B6", highlight: "#FBCFE8", shadow: "#DB2777" },
+        { main: "#F59E0B", highlight: "#FDE68A", shadow: "#D97706" },
+        { main: "#EC4899", highlight: "#F9A8D4", shadow: "#9D174D" }
       ];
 
       const particleCount = Math.min(48, Math.max(24, Math.floor(width / 32)));
@@ -897,7 +910,7 @@
 
       function createParticle(startAtTop = false) {
         const palette = palettes[Math.floor(Math.random() * palettes.length)];
-        const isFullRose = Math.random() < 0.28; // 28% full layered rose blossoms, 72% fluttering petals
+        const isFullRose = Math.random() < 0.28;
         return {
           x: Math.random() * width,
           y: startAtTop ? -30 - Math.random() * 140 : Math.random() * height,
@@ -937,7 +950,6 @@
 
         ctx.fillStyle = grad;
         ctx.beginPath();
-        // Heart-curved organic rose petal silhouette
         ctx.moveTo(0, -s);
         ctx.bezierCurveTo(s * 0.95, -s * 1.15, s * 1.15, s * 0.25, 0, s);
         ctx.bezierCurveTo(-s * 1.15, s * 0.25, -s * 0.95, -s * 1.15, 0, -s);
@@ -953,7 +965,6 @@
         ctx.globalAlpha = p.opacity;
 
         const r = p.size;
-        // Outer 5 rose petals
         for (let i = 0; i < 5; i++) {
           ctx.save();
           ctx.rotate((i * Math.PI * 2) / 5);
@@ -963,7 +974,6 @@
           ctx.fill();
           ctx.restore();
         }
-        // Inner 4 lighter rose petals
         for (let i = 0; i < 4; i++) {
           ctx.save();
           ctx.rotate((i * Math.PI * 2) / 4 + 0.4);
@@ -973,7 +983,6 @@
           ctx.fill();
           ctx.restore();
         }
-        // Golden-crimson rose bud center
         ctx.fillStyle = "#FBBF24";
         ctx.beginPath();
         ctx.arc(0, 0, r * 0.18, 0, Math.PI * 2);
@@ -999,7 +1008,6 @@
             drawRosePetal(p);
           }
 
-          // Respawn seamlessly at the top once shattered past bottom
           if (p.y > height + 35 || p.x < -50 || p.x > width + 50) {
             particles[i] = createParticle(true);
           }
@@ -1011,11 +1019,7 @@
       animate();
     })();
 
-    /**
-     * =========================================================================
-     * YOUTUBE AUDIO CONTROLLER (Plays 1:05 to 3:00 & Loops Seamlessly)
-     * =========================================================================
-     */
+    // YouTube Audio Controller (1:05 to 3:00)
     let ytPlayer = null;
     let isAudioPlaying = false;
     let playerReady = false;
@@ -1146,11 +1150,7 @@
     document.addEventListener("touchstart", handleFirstInteraction, { passive: true });
     document.addEventListener("keydown", handleFirstInteraction, { passive: true });
 
-    /**
-     * =========================================================================
-     * 3-CARD LIVE MILESTONE COUNTDOWNS
-     * =========================================================================
-     */
+    // Live Countdowns
     function updateCountdownCard(targetIso, prefix) {
       const target = new Date(targetIso).getTime();
       const now = Date.now();
@@ -1175,11 +1175,7 @@
     tickAllCountdowns();
     setInterval(tickAllCountdowns, 1000);
 
-    /**
-     * =========================================================================
-     * PULL-TASSEL SAVE THE DATE SCROLL & WAX SEAL INVITATION
-     * =========================================================================
-     */
+    // Pull-Tassel Scroll & Wax Seal Invitation
     const tasselBtn = document.getElementById("tasselBtn");
     const scrollParchment = document.getElementById("scrollParchment");
     const tasselHint = document.getElementById("tasselHint");
@@ -1210,11 +1206,7 @@
       });
     }
 
-    /**
-     * =========================================================================
-     * COPY ADDRESS & SCROLL REVEAL HANDLERS
-     * =========================================================================
-     */
+    // Copy Address & Scroll Reveal
     document.querySelectorAll(".copy-addr-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         const text = btn.getAttribute("data-copy");
