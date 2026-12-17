@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Royal Wedding of Mir Mashiyat Abbas &amp; Anushe Zainab — Alipur &amp; Narsipura</title>
-  <meta name="description" content="Official Wedding Invitation of Mir Mashiyat Abbas &amp; Anushe Zainab. Celebrations in Alipur and Narsipura, Karnataka." />
+  <title>Royal Wedding of Mir Mashiyath Abbas &amp; Anushe Fathima — Alipur &amp; Holenarsipur</title>
+  <meta name="description" content="Official Wedding Invitation of Mir Mashiyath Abbas &amp; Anushe Fathima. Celebrations in Alipur and Holenarsipur, Karnataka." />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -164,14 +164,6 @@
       animation: gentleFloat 4.5s ease-in-out infinite;
     }
 
-    @keyframes pulseHalo {
-      0%, 100% { box-shadow: 0 0 0 0 rgba(225, 29, 72, 0.35), 0 0 20px rgba(245, 158, 11, 0.25); }
-      50% { box-shadow: 0 0 0 12px rgba(225, 29, 72, 0), 0 0 32px rgba(244, 114, 182, 0.45); }
-    }
-    .pulse-halo {
-      animation: pulseHalo 3s infinite;
-    }
-
     .scroll-parchment {
       max-height: 0;
       opacity: 0;
@@ -179,7 +171,7 @@
       transition: max-height 0.9s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.6s ease, padding 0.6s ease;
     }
     .scroll-parchment.open {
-      max-height: 760px;
+      max-height: 780px;
       opacity: 1;
       padding-top: 2rem;
       padding-bottom: 2rem;
@@ -241,7 +233,7 @@
 </head>
 <body class="arabesque-bg antialiased selection:bg-rose-200 selection:text-crimson">
 
-  <!-- Full-Screen Falling Rose Flowers & Petals Canvas (Shattering Top to Bottom) -->
+  <!-- Full-Screen Falling Rose Flowers & Petals Canvas -->
   <canvas id="rosePetalCanvas" class="fixed inset-0 w-full h-full pointer-events-none z-40" aria-hidden="true"></canvas>
 
   <!-- Hidden YouTube Audio Container (Plays 1:05 to 3:00 seamlessly) -->
@@ -285,63 +277,55 @@
   <!-- HERO SECTION -->
   <section id="home" class="relative pt-28 pb-16 sm:pt-36 sm:pb-24 px-4 overflow-hidden">
     <div class="max-w-4xl mx-auto text-center">
-      <!-- Bismillah Calligraphy -->
-      <p class="font-arabic text-2xl sm:text-3xl text-crimson mb-2 tracking-wide" dir="rtl">
+      <!-- Bismillah & 786/92/110 -->
+      <p class="font-arabic text-2xl sm:text-3xl text-crimson mb-1 tracking-wide" dir="rtl">
         بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
       </p>
-      <p class="uppercase tracking-[0.28em] text-[11px] sm:text-xs text-saffron-deep font-semibold mb-8">
-        🌹 Royal Wedding Celebrations 🌹
+      <p class="font-serif text-xs sm:text-sm font-bold tracking-[0.35em] text-saffron-deep mb-3">
+        786 / 92 / 110
+      </p>
+      <p class="font-editorial italic text-base sm:text-lg text-ink-muted max-w-xl mx-auto mb-8">
+        In the Name of Allah, The most beneficent &amp; merciful<br />
+        With the Blessings of Chaharda Masoomeen (A.S.) and Imam-E-Zamana (A.T.F.)
       </p>
 
       <!-- Mughal Arch Hero Frame -->
       <div class="mughal-arch max-w-2xl mx-auto px-6 sm:px-14 pt-14 pb-12 sm:pt-20 sm:pb-16 relative">
-        <!-- Couple Artwork Banner inside Arch -->
         <div class="w-44 h-44 sm:w-52 sm:h-52 mx-auto mb-6 rounded-full p-1.5 bg-gradient-to-tr from-rosepetal via-saffron to-pink-400 shadow-royal animate-float">
           <img
-            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdEu6-iktfhD0c_9FkKPXyRVpyg1Wgkp8-3-j70yoHJg&s=10"
+            src="./images (2).jpg"
             alt="Muslim wedding couple standing together under an ornate arch with pink roses"
             class="w-full h-full object-cover object-top rounded-full border-4 border-ivory-card"
           />
         </div>
 
-        <p class="font-editorial italic text-lg sm:text-xl text-ink-muted mb-3">
-          With the blessings of Allah (SWT) &amp; Ahlulbayt (AS)
+        <p class="uppercase tracking-[0.22em] text-[11px] sm:text-xs text-saffron-deep font-bold mb-2">
+          Wedding / Nikah Invitation
         </p>
 
-        <!-- Couple Display Names -->
         <h1 class="font-display text-3xl sm:text-5xl md:text-6xl font-bold festive-foil-text leading-tight tracking-wide">
-          Mir Mashiyat Abbas
+          Mir Mashiyath Abbas
         </h1>
 
         <div class="my-3 sm:my-4 flex items-center justify-center gap-4">
           <span class="h-px w-12 sm:w-20 bg-gradient-to-r from-transparent via-saffron to-rosepetal"></span>
-          <span class="font-editorial italic text-2xl sm:text-3xl text-rosepetal font-bold">&amp;</span>
+          <span class="font-editorial italic text-2xl sm:text-3xl text-rosepetal font-bold">With</span>
           <span class="h-px w-12 sm:w-20 bg-gradient-to-l from-transparent via-saffron to-rosepetal"></span>
         </div>
 
         <h2 class="font-display text-3xl sm:text-5xl md:text-6xl font-bold festive-foil-text leading-tight tracking-wide">
-          Anushe Zainab
+          Anushe Fathima
         </h2>
 
-        <!-- Arabic Monogram / Couple Line -->
-        <p class="font-arabic text-2xl sm:text-3xl text-crimson mt-5" dir="rtl">
-          مير مشيت عباس و أنوشے زينب
-        </p>
-
-        <!-- Quranic Verse -->
-        <div class="mt-8 pt-6 border-t border-rose-200 max-w-md mx-auto">
-          <p class="font-arabic text-xl sm:text-2xl text-ink mb-1" dir="rtl">
-            وَخَلَقْنَاكُمْ أَزْوَاجًا
-          </p>
-          <p class="font-editorial italic text-base sm:text-lg text-ink-muted">
-            “And We created you in pairs” — Surah An-Naba (78:8)
+        <div class="mt-8 pt-6 border-t border-rose-200 max-w-lg mx-auto">
+          <p class="font-editorial italic text-lg sm:text-xl text-ink-muted">
+            “Oh Allah Guide this marriage to best of understanding, happiness, prosperity and success”
           </p>
         </div>
 
-        <!-- Two Cities Badge -->
         <div class="mt-7 inline-flex items-center gap-2.5 px-5 py-2 rounded-full bg-gradient-to-r from-rose-100/90 via-amber-100/90 to-pink-100/90 border border-rose-300/70 text-xs sm:text-sm font-serif tracking-wider text-ink shadow-sm">
           <span class="text-rosepetal">❖</span>
-          <span>Alipur &amp; Narsipura • Karnataka, India</span>
+          <span>Alipur &amp; Holenarsipur • Karnataka, India</span>
           <span class="text-saffron-deep">❖</span>
         </div>
       </div>
@@ -361,7 +345,7 @@
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <!-- Milestone 1: Haldi -->
+        <!-- Milestone 1: Haldi (Alipur) -->
         <div class="royal-card rounded-2xl p-6 text-center transition-transform hover:-translate-y-1.5">
           <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 text-saffron-deep text-[11px] font-bold uppercase tracking-wider mb-3 border border-amber-300/60">
             <span>1</span> • <span>Rasm-e-Haldi</span>
@@ -390,13 +374,13 @@
           </div>
         </div>
 
-        <!-- Milestone 2: Shukrana -->
+        <!-- Milestone 2: Shukrana (Holenarsipur) -->
         <div class="royal-card rounded-2xl p-6 text-center transition-transform hover:-translate-y-1.5">
           <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-pink-100 text-rosepetal-deep text-[11px] font-bold uppercase tracking-wider mb-3 border border-pink-300/60">
             <span>2</span> • <span>Shukrana</span>
           </div>
           <h3 class="font-serif text-xl font-bold text-ink mb-1">Mehfil-e-Shukrana</h3>
-          <p class="text-xs font-semibold text-rosepetal mb-1">Alipur, Karnataka • India</p>
+          <p class="text-xs font-semibold text-rosepetal mb-1">Holenarsipur, Karnataka • India</p>
           <p class="text-xs text-ink-muted mb-5">Saturday, 16th January 2027</p>
 
           <div class="grid grid-cols-4 gap-2 bg-gradient-to-b from-pink-50 to-amber-50/60 rounded-xl p-3 border border-pink-200">
@@ -419,14 +403,14 @@
           </div>
         </div>
 
-        <!-- Milestone 3: Nikah-e-Mubarak -->
+        <!-- Milestone 3: Nikah-e-Mubarak (Holenarsipur) -->
         <div class="royal-card rounded-2xl p-6 text-center transition-transform hover:-translate-y-1.5 ring-1 ring-rose-300">
           <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-rose-100 text-crimson text-[11px] font-bold uppercase tracking-wider mb-3 border border-rose-300/70">
-            <span>3</span> • <span>Main Union</span>
+            <span>3</span> • <span>Nikah</span>
           </div>
           <h3 class="font-serif text-xl font-bold text-ink mb-1">Nikah-e-Mubarak</h3>
-          <p class="text-xs font-semibold text-crimson mb-1">Narsipura, Karnataka • India</p>
-          <p class="text-xs text-ink-muted mb-5">Sunday, 17th January 2027</p>
+          <p class="text-xs font-semibold text-crimson mb-1">Holenarsipur, Karnataka • India</p>
+          <p class="text-xs text-ink-muted mb-5">Sun, 17th Jan 2027 (8th Shaban 1448)</p>
 
           <div class="grid grid-cols-4 gap-2 bg-gradient-to-b from-rose-50 to-amber-50/70 rounded-xl p-3 border border-rose-200">
             <div>
@@ -453,156 +437,149 @@
 
   <!-- BLESSINGS & FAMILIES INVITATION SECTION -->
   <section class="py-12 sm:py-16 px-4 reveal-section">
-    <div class="max-w-3xl mx-auto royal-card rounded-3xl p-8 sm:p-12 text-center">
+    <div class="max-w-4xl mx-auto royal-card rounded-3xl p-8 sm:p-12 text-center">
       <div class="w-24 h-24 mx-auto mb-4 rounded-2xl overflow-hidden border-2 border-rose-300/80 shadow-md bg-ivory-card">
         <img
-          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs4nhzASn1-p3Wt9rEguMHR5_ZLR1578MJW0uWo8-xIQ&s=10"
+          src="./images (1).jpg"
           alt="Muslim couple wedding illustration"
           class="w-full h-full object-cover"
         />
       </div>
 
-      <p class="uppercase tracking-[0.26em] text-xs font-semibold text-saffron-deep mb-3">
-        ✦ Blessings &amp; Invitation ✦
+      <p class="uppercase tracking-[0.26em] text-xs font-semibold text-saffron-deep mb-2">
+        ✦ Solicit Your Gracious Presence ✦
       </p>
       <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ink mb-6">
         The Families Of
       </h2>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 items-center my-6">
-        <div class="p-5 rounded-2xl bg-gradient-to-br from-rose-50/90 via-ivory-card to-amber-50/80 border border-rose-200/80 shadow-sm">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch my-6 text-center">
+        <!-- Groom's Family -->
+        <div class="p-6 rounded-2xl bg-gradient-to-br from-rose-50/90 via-ivory-card to-amber-50/80 border border-rose-200/80 shadow-sm flex flex-col justify-center">
           <p class="text-[11px] uppercase tracking-[0.2em] text-rosepetal font-bold mb-1">Groom's Parents</p>
-          <p class="font-serif text-lg sm:text-xl font-bold text-ink">Mir Sabith Raza</p>
-          <p class="font-editorial italic text-base text-saffron-deep font-semibold">&amp;</p>
-          <p class="font-serif text-lg sm:text-xl font-bold text-ink">Abbasi Banu</p>
+          <p class="font-serif text-lg sm:text-xl font-bold text-ink">Mrs. &amp; Mr. Mir Sabith Raza</p>
+          <p class="text-xs font-semibold text-saffron-deep mt-1">Building Contractor</p>
+          <p class="text-xs text-ink-muted mt-0.5 mb-3">Alipur, Gauribidanur Taluk, Chikkaballapur Dist.</p>
+          <div class="border-t border-rose-200/70 pt-3 text-xs text-ink-muted space-y-1">
+            <p><strong class="text-ink">Paternal Grand S/o:</strong> Zawwer Mir Noushad Ali</p>
+            <p><strong class="text-ink">Maternal Grand S/o:</strong> Late Mir Murtuza Hussain</p>
+          </div>
         </div>
 
-        <div class="p-5 rounded-2xl bg-gradient-to-br from-amber-50/80 via-ivory-card to-pink-50/90 border border-pink-200/80 shadow-sm">
+        <!-- Bride's Family -->
+        <div class="p-6 rounded-2xl bg-gradient-to-br from-amber-50/80 via-ivory-card to-pink-50/90 border border-pink-200/80 shadow-sm flex flex-col justify-center">
           <p class="text-[11px] uppercase tracking-[0.2em] text-saffron-deep font-bold mb-1">Bride's Parents</p>
-          <p class="font-serif text-lg sm:text-xl font-bold text-ink">Mir Abbas</p>
-          <p class="font-editorial italic text-base text-rosepetal font-semibold">&amp;</p>
-          <p class="font-serif text-lg sm:text-xl font-bold text-ink">Naseema</p>
+          <p class="font-serif text-lg sm:text-xl font-bold text-ink">Mrs. &amp; Mr. Mir Sarwer Ali</p>
+          <p class="text-xs text-ink-muted mt-1 mb-3">(Holenarsipur.)</p>
+          <div class="border-t border-pink-200/70 pt-3 text-xs text-ink-muted space-y-1">
+            <p><strong class="text-ink">Paternal Grand D/o:</strong> Mir Akber Ali</p>
+            <p><strong class="text-ink">Maternal Grand D/o:</strong> Late Mir Aslam Ali</p>
+          </div>
         </div>
       </div>
 
-      <p class="font-editorial text-xl sm:text-2xl text-ink-muted leading-relaxed max-w-xl mx-auto mt-6">
-        Cordially invite you and your esteemed family to grace the auspicious wedding celebrations of their beloved children
-        <span class="text-crimson font-semibold">Mir Mashiyat Abbas</span> &amp; <span class="text-crimson font-semibold">Anushe Zainab</span>.
+      <p class="font-editorial text-xl sm:text-2xl text-ink-muted leading-relaxed max-w-2xl mx-auto mt-6">
+        Solicit your gracious presence with family and friends on the auspicious occasion of the Wedding / Nikah of our son
+        <span class="text-crimson font-semibold">Mir Mashiyath Abbas</span> with <span class="text-crimson font-semibold">Anushe Fathima</span>.
       </p>
     </div>
   </section>
 
-  <!-- NUMBERED CELEBRATION CHAPTERS (01 Alipur & 02 Narsipura) -->
+  <!-- NUMBERED CELEBRATION CHAPTERS (01 Alipur & 02 Holenarsipur) -->
   <section id="events" class="py-12 sm:py-20 px-4 reveal-section">
     <div class="max-w-5xl mx-auto space-y-14">
 
-      <!-- CHAPTER 01: ALIPUR, KARNATAKA -->
+      <!-- CHAPTER 01: ALIPUR, KARNATAKA (Haldi) -->
       <div class="royal-card rounded-3xl p-6 sm:p-10 md:p-12">
         <div class="flex flex-col sm:flex-row sm:items-end justify-between border-b border-rose-200 pb-6 mb-8 gap-4">
           <div>
-            <span class="text-xs font-bold tracking-[0.25em] uppercase text-rosepetal block mb-1.5">
-              01 / Pre-Wedding Celebrations
+            <span class="text-xs font-bold tracking-[0.25em] uppercase text-saffron-deep block mb-1.5">
+              01 / Pre-Wedding Rituals
             </span>
             <h2 class="font-serif text-2xl sm:text-4xl font-bold text-ink">
               Alipur, Karnataka
             </h2>
           </div>
           <p class="font-editorial italic text-lg text-ink-muted">
-            ◆ Marigold warmth, rose petals &amp; family gatherings
+            ◆ Gauribidanur Taluk, Chikkaballapur Dist.
           </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <!-- Haldi Card -->
-          <div class="rounded-2xl bg-gradient-to-br from-amber-50/95 via-yellow-50/70 to-rose-50/60 border border-amber-300/70 p-6 flex flex-col justify-between transition-transform hover:-translate-y-1">
-            <div>
-              <div class="flex items-center justify-between mb-3">
-                <span class="px-3 py-1 rounded-full bg-amber-200/70 text-saffron-deep text-xs font-bold">
-                  11:00 AM Onwards
-                </span>
-                <span class="text-xs uppercase tracking-widest text-saffron-deep font-semibold">Alipur</span>
-              </div>
-              <h3 class="font-serif text-2xl font-bold text-ink mb-2">Rasm-e-Haldi</h3>
-              <p class="text-sm text-ink-muted leading-relaxed mb-4">
-                A vibrant morning bathed in saffron turmeric blessings, marigold blooms, and festive family joy in Alipur.
-              </p>
-            </div>
-            <div class="pt-4 border-t border-amber-200/80 flex items-center justify-between text-xs text-ink">
-              <span class="font-semibold">📍 Alipur, Karnataka</span>
-              <a href="#venues" class="text-crimson font-semibold hover:underline">View Location →</a>
-            </div>
+        <div class="rounded-2xl bg-gradient-to-br from-amber-50/95 via-yellow-50/70 to-rose-50/60 border border-amber-300/70 p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-amber-200/70 text-saffron-deep text-xs font-bold mb-3">
+              Rasm-e-Haldi • 11:00 AM Onwards
+            </span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ink mb-2">Haldi Ceremony</h3>
+            <p class="text-sm text-ink-muted leading-relaxed max-w-xl">
+              A vibrant morning bathed in saffron turmeric blessings, marigold blooms, and festive family joy at Alipur, Gauribidanur Taluk, Chikkaballapur Dist.
+            </p>
           </div>
-
-          <!-- Shukrana Card -->
-          <div class="rounded-2xl bg-gradient-to-br from-pink-50/95 via-rose-50/75 to-amber-50/60 border border-pink-300/70 p-6 flex flex-col justify-between transition-transform hover:-translate-y-1">
-            <div>
-              <div class="flex items-center justify-between mb-3">
-                <span class="px-3 py-1 rounded-full bg-pink-200/70 text-crimson text-xs font-bold">
-                  7:30 PM Onwards
-                </span>
-                <span class="text-xs uppercase tracking-widest text-rosepetal font-semibold">Alipur</span>
-              </div>
-              <h3 class="font-serif text-2xl font-bold text-ink mb-2">Mehfil-e-Shukrana</h3>
-              <p class="text-sm text-ink-muted leading-relaxed mb-4">
-                An enchanting evening of gratitude, rose-scented hospitality, prayers, and celebratory dinner in Alipur.
-              </p>
-            </div>
-            <div class="pt-4 border-t border-pink-200/80 flex items-center justify-between text-xs text-ink">
-              <span class="font-semibold">📍 Alipur, Karnataka</span>
-              <a href="#venues" class="text-crimson font-semibold hover:underline">View Location →</a>
-            </div>
-          </div>
+          <a href="#venues" class="shrink-0 inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-gradient-to-r from-saffron-deep to-amber-500 text-white text-xs font-semibold uppercase tracking-wider hover:opacity-95 transition-opacity shadow">
+            View Location →
+          </a>
         </div>
-        <p class="text-xs text-ink-light mt-5 text-right">All timings shown in India Standard Time (IST).</p>
       </div>
 
-      <!-- CHAPTER 02: NARSIPURA, KARNATAKA -->
+      <!-- CHAPTER 02: HOLENARSIPUR, KARNATAKA (Shukrana & Nikah) -->
       <div class="royal-card rounded-3xl p-6 sm:p-10 md:p-12 ring-1 ring-rose-300/80">
         <div class="flex flex-col sm:flex-row sm:items-end justify-between border-b border-rose-200 pb-6 mb-8 gap-4">
           <div>
             <span class="text-xs font-bold tracking-[0.25em] uppercase text-crimson block mb-1.5">
-              02 / The Sacred Union
+              02 / Shukrana &amp; Nikah
             </span>
             <h2 class="font-serif text-2xl sm:text-4xl font-bold text-ink">
-              Narsipura, Karnataka
+              Holenarsipur, Karnataka
             </h2>
           </div>
           <p class="font-editorial italic text-lg text-ink-muted">
-            ◆ Nikah-e-Mubarak &amp; Royal Wedding Banquet
+            ◆ Basavanagudi Beedi, River Bank Road
           </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
-          <div class="rounded-2xl overflow-hidden border border-rose-300/70 shadow-md bg-ivory-card">
-            <img
-              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl3-VVCab8IQNPROsb4uotxV6vi_OWDsTbk94YTeV4vw&s=10"
-              alt="Muslim bride and groom walking along a floral wedding aisle with lanterns"
-              class="w-full h-64 object-cover object-top"
-            />
-            <div class="p-6 bg-gradient-to-br from-rose-50/90 via-ivory-card to-amber-50/75">
-              <span class="inline-block px-3 py-1 rounded-full bg-gradient-to-r from-crimson to-rosepetal text-white text-xs font-semibold mb-3 shadow-sm">
-                Nikah Ceremony • 11:30 AM
-              </span>
-              <h3 class="font-serif text-2xl font-bold text-ink mb-2">Nikah-e-Mubarak</h3>
-              <p class="text-sm text-ink-muted leading-relaxed mb-3">
-                Join us in prayers as <strong class="text-crimson">Mir Mashiyat Abbas</strong> and <strong class="text-crimson">Anushe Zainab</strong> unite in the sacred bond of Nikah in Narsipura.
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+          <!-- Shukrana Card -->
+          <div class="rounded-2xl bg-gradient-to-br from-pink-50/95 via-rose-50/75 to-amber-50/60 border border-pink-300/70 p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="px-3 py-1 rounded-full bg-pink-200/70 text-crimson text-xs font-bold">
+                  Saturday, 16 Jan 2027
+                </span>
+                <span class="text-xs uppercase tracking-widest text-rosepetal font-semibold">Holenarsipur</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-ink mb-2">Mehfil-e-Shukrana</h3>
+              <p class="text-sm text-ink-muted leading-relaxed mb-4">
+                An enchanting evening of gratitude, prayers, and celebratory dinner surrounded by loved ones in Holenarsipur.
               </p>
-              <p class="text-xs font-semibold text-saffron-deep">Followed by Royal Wedding Feast (Dawat-e-Walima / Lunch)</p>
+            </div>
+            <div class="pt-4 border-t border-pink-200/80 flex items-center justify-between text-xs text-ink">
+              <span class="font-semibold">📍 Holenarsipur, Karnataka</span>
+              <a href="#venues" class="text-crimson font-semibold hover:underline">View Location →</a>
             </div>
           </div>
 
-          <div class="rounded-2xl bg-gradient-to-br from-pink-100/60 via-rose-50/80 to-amber-100/60 border border-rose-200 p-6 sm:p-8 text-center">
-            <p class="font-arabic text-2xl text-crimson mb-2" dir="rtl">
-              بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
-            </p>
-            <p class="font-editorial italic text-base text-ink-muted mb-5">
-              “May Allah bless you both, shower His blessings upon you, and unite you in goodness.”
-            </p>
-            <a href="https://www.google.com/maps/search/?api=1&query=Narsipura+Karnataka" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-crimson via-rosepetal to-saffron-deep text-white text-xs font-semibold uppercase tracking-wider hover:opacity-95 transition-opacity shadow-md">
-              <span>📍 Get Directions to Narsipura</span>
-            </a>
+          <!-- Nikah Card -->
+          <div class="rounded-2xl overflow-hidden border border-rose-300/70 shadow-md bg-ivory-card flex flex-col justify-between">
+            <img
+              src="./images.jpg"
+              alt="Muslim bride and groom walking along a floral wedding aisle with lanterns"
+              class="w-full h-48 object-cover object-top"
+            />
+            <div class="p-6 bg-gradient-to-br from-rose-50/90 via-ivory-card to-amber-50/75 flex-1">
+              <span class="inline-block px-3 py-1 rounded-full bg-gradient-to-r from-crimson to-rosepetal text-white text-xs font-semibold mb-3 shadow-sm">
+                Sunday 17th Jan 2027 • 11:00 a.m.
+              </span>
+              <h3 class="font-serif text-2xl font-bold text-ink mb-1">Nikah-e-Mubarak</h3>
+              <p class="text-xs font-semibold text-saffron-deep mb-2">(8th Shaban 1448 Hijri) • Lunch thereafter</p>
+              <p class="text-sm text-ink-muted leading-relaxed">
+                <strong class="text-crimson">Zainabiya Shadi Mahal</strong><br />
+                In Ashur Khana-E-Imam-E-Zamana (A.T.F),<br />
+                Basavanagudi Beedi, River Bank Road, Holenarsipur.
+              </p>
+            </div>
           </div>
         </div>
+        <p class="text-xs text-ink-light mt-5 text-right">All timings shown in India Standard Time (IST).</p>
       </div>
 
     </div>
@@ -625,8 +602,8 @@
         <div class="mughal-arch px-7 pt-10 pb-10 text-center">
           <div class="w-28 h-28 mx-auto mb-4 rounded-full p-1 bg-gradient-to-tr from-saffron to-rosepetal shadow-md">
             <img
-              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDzDijFcznKd1VFOppmZOj9T2GlcLs8RkSC9gRYH6h2g&s=10"
-              alt="Groom Mir Mashiyat Abbas portrait"
+              src="./images.jpg"
+              alt="Groom Mir Mashiyath Abbas portrait"
               class="w-full h-full object-cover object-[36%_18%] rounded-full border-2 border-ivory-card"
             />
           </div>
@@ -634,21 +611,22 @@
             The Groom
           </p>
           <h3 class="font-display text-2xl sm:text-3xl font-bold festive-foil-text mb-3">
-            Mir Mashiyat Abbas
+            Mir Mashiyath Abbas
           </h3>
           <div class="w-16 h-px bg-gradient-to-r from-transparent via-rose-400 to-transparent mx-auto my-4"></div>
           <p class="text-xs uppercase tracking-widest text-ink-muted mb-1">Son of</p>
           <p class="font-serif text-base sm:text-lg font-semibold text-ink">
-            Mir Sabith Raza &amp; Abbasi Banu
+            Mrs. &amp; Mr. Mir Sabith Raza
           </p>
+          <p class="text-xs text-ink-muted mt-1">Alipur, Gauribidanur Taluk, Chikkaballapur Dist.</p>
         </div>
 
         <!-- Bride Arch Card -->
         <div class="mughal-arch px-7 pt-10 pb-10 text-center">
           <div class="w-28 h-28 mx-auto mb-4 rounded-full p-1 bg-gradient-to-tr from-rosepetal to-amber-400 shadow-md">
             <img
-              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMCPABt0WxyKulCv-mWk9fD_HYCz-b8QrAp8AjpLmW2w&s=10"
-              alt="Bride Anushe Zainab portrait"
+              src="./images (2).jpg"
+              alt="Bride Anushe Fathima portrait"
               class="w-full h-full object-cover object-[56%_24%] rounded-full border-2 border-ivory-card"
             />
           </div>
@@ -656,13 +634,14 @@
             The Bride
           </p>
           <h3 class="font-display text-2xl sm:text-3xl font-bold festive-foil-text mb-3">
-            Anushe Zainab
+            Anushe Fathima
           </h3>
           <div class="w-16 h-px bg-gradient-to-r from-transparent via-amber-400 to-transparent mx-auto my-4"></div>
           <p class="text-xs uppercase tracking-widest text-ink-muted mb-1">Daughter of</p>
           <p class="font-serif text-base sm:text-lg font-semibold text-ink">
-            Mir Abbas &amp; Naseema
+            Mrs. &amp; Mr. Mir Sarwer Ali
           </p>
+          <p class="text-xs text-ink-muted mt-1">(Holenarsipur.)</p>
         </div>
       </div>
     </div>
@@ -684,25 +663,24 @@
         <div class="relative max-w-xs mx-auto">
           <div class="h-4 rounded-full bg-gradient-to-r from-saffron-deep via-amber-300 to-saffron-deep shadow-md border border-amber-500/40"></div>
 
-          <!-- Unrolling Parchment -->
           <div id="scrollParchment" class="scroll-parchment bg-gradient-to-b from-ivory-card via-rose-50/50 to-amber-50/50 border-x border-rose-200 px-5 text-center shadow-inner">
             <img
-              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5tzHfC9_a13a-SmEOEWjN8FQ4_PBtKvZmagt_HxFFBA&s=10"
+              src="./download.jpg"
               alt="Muslim couple seated on a floral decorated swing"
               class="w-32 h-32 mx-auto mb-3 object-contain rounded-xl"
             />
-            <p class="text-xs uppercase tracking-[0.25em] text-rosepetal font-bold mb-1">Sunday</p>
+            <p class="text-xs uppercase tracking-[0.25em] text-rosepetal font-bold mb-1">Sunday • Insha Allah</p>
             <p class="font-display text-4xl font-bold festive-foil-text my-1">17</p>
             <p class="font-serif text-lg font-semibold text-ink uppercase tracking-widest">January 2027</p>
+            <p class="text-[11px] font-semibold text-saffron-deep mt-1">(8th Shaban 1448 Hijri)</p>
             <div class="my-2 text-saffron-deep">◆</div>
-            <p class="font-serif text-base font-bold text-ink">Nikah-e-Mubarak</p>
-            <p class="text-xs text-ink-muted mt-1">Narsipura, Karnataka • India</p>
-            <p class="text-[11px] text-crimson font-medium mt-2">Haldi &amp; Shukrana at Alipur</p>
+            <p class="font-serif text-base font-bold text-ink">Nikah: 11:00 a.m.</p>
+            <p class="text-xs text-ink-muted mt-1">Zainabiya Shadi Mahal, Holenarsipur</p>
+            <p class="text-[11px] text-crimson font-medium mt-2">Lunch thereafter</p>
           </div>
 
           <div class="h-4 rounded-full bg-gradient-to-r from-saffron-deep via-amber-300 to-saffron-deep shadow-md border border-amber-500/40"></div>
 
-          <!-- Interactive Hanging Tassel -->
           <div class="flex flex-col items-center">
             <div class="w-0.5 h-8 bg-saffron-deep"></div>
             <button id="tasselBtn" type="button" class="tassel-sway group flex flex-col items-center focus:outline-none" aria-label="Pull tassel to reveal save the date">
@@ -727,10 +705,9 @@
           A Blessed Invitation
         </h3>
         <p class="text-xs text-ink-muted mb-6">
-          Mashiyat &amp; Anushe • Nikah-e-Mubarak • Narsipura
+          Mashiyath &amp; Anushe Fathima • Nikah • Holenarsipur
         </p>
 
-        <!-- Closed Seal State -->
         <div id="sealPrompt" class="py-6 flex flex-col items-center">
           <button id="waxSealBtn" type="button" class="wax-seal w-24 h-24 rounded-full flex flex-col items-center justify-center text-amber-100 cursor-pointer" aria-label="Tap wax seal to open invitation">
             <span class="font-display text-xl font-bold tracking-wider">M&amp;A</span>
@@ -741,25 +718,25 @@
           </p>
         </div>
 
-        <!-- Revealed Invitation Card -->
         <div id="invitationBody" class="invitation-body text-center border-t border-rose-200 pt-5">
           <img
-            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQHgq0UkCY5PDp6XZZpz8HJ-mgNGBHxNF5HBbyofiXIg&s=10"
+            src="./images (2).jpg"
             alt="Couple wedding portrait inside invitation"
             class="w-full h-36 object-cover object-center rounded-xl mb-4 border border-rose-200"
           />
           <p class="text-xs uppercase tracking-[0.25em] text-saffron-deep font-bold mb-2">
-            ✦ Bismillah ✦
+            ✦ Insha Allah ✦
           </p>
           <h4 class="font-serif text-xl font-bold text-ink mb-2">
-            Our Nikah in Narsipura
+            Our Nikah in Holenarsipur
           </h4>
           <p class="font-editorial text-lg text-ink-muted leading-relaxed mb-4">
-            With the blessings of Allah and our parents — <strong class="text-ink">Mir Sabith Raza &amp; Abbasi Banu</strong> and <strong class="text-ink">Mir Abbas &amp; Naseema</strong> — we joyfully invite you to share in our wedding celebrations.
+            Sunday 17th January 2027 (8th Shaban 1448 Hijri) at 11:00 a.m. followed by Lunch.
           </p>
           <div class="bg-gradient-to-r from-rose-50 via-amber-50 to-pink-50 rounded-xl p-3.5 border border-rose-200 text-xs space-y-1.5 text-ink mb-4">
-            <p><strong>Haldi &amp; Shukrana:</strong> Alipur, Karnataka</p>
-            <p><strong>Nikah-e-Mubarak:</strong> Narsipura, Karnataka</p>
+            <p><strong>Haldi:</strong> Alipur, Karnataka</p>
+            <p><strong>Shukrana:</strong> Holenarsipur, Karnataka</p>
+            <p><strong>Nikah Venue:</strong> Zainabiya Shadi Mahal, Basavanagudi Beedi, River Bank Road, Holenarsipur</p>
           </div>
           <button id="resealBtn" type="button" class="text-xs font-semibold text-rosepetal hover:underline">
             ↺ Close &amp; Seal Again
@@ -767,6 +744,34 @@
         </div>
       </div>
 
+    </div>
+  </section>
+
+  <!-- WITH BEST COMPLIMENTS FROM -->
+  <section class="py-10 sm:py-16 px-4 reveal-section">
+    <div class="max-w-3xl mx-auto royal-card rounded-3xl p-8 sm:p-10 text-center">
+      <p class="uppercase tracking-[0.26em] text-xs font-semibold text-rosepetal mb-2">
+        ✦ With Best Compliments From ✦
+      </p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-6 text-sm sm:text-base font-serif font-semibold text-ink">
+        <div class="space-y-2 p-4 rounded-2xl bg-rose-50/60 border border-rose-200/70">
+          <p>Mir Abbas Ali</p>
+          <p>Mir Ashraf Ali</p>
+          <p>Mirza Arshi Abbas</p>
+          <p>Mir Raza Abbas</p>
+          <p>Mir Mazhar Abbas</p>
+          <p>Mir Ali Hussain</p>
+          <p>Mir Aoj Abbas</p>
+        </div>
+        <div class="space-y-2 p-4 rounded-2xl bg-amber-50/60 border border-amber-200/70">
+          <p>Mir Akbar Ali &amp; Family</p>
+          <p>Late Mir Aslam Ali &amp; Family</p>
+          <p>Mir Roushan Ali</p>
+          <p>Daulath Ali</p>
+          <p>Mir Arif Ali</p>
+          <p class="pt-2 text-crimson italic font-editorial text-lg">Relatives &amp; Friends</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -790,51 +795,51 @@
               Event 01 • Haldi
             </span>
             <h3 class="font-serif text-xl font-bold text-ink mb-1">Alipur, Karnataka</h3>
-            <p class="text-xs text-ink-muted mb-4">Chikkaballapur District, Karnataka, India</p>
+            <p class="text-xs text-ink-muted mb-4">Gauribidanur Taluk, Chikkaballapur Dist., Karnataka</p>
           </div>
           <div class="flex items-center gap-2 pt-3 border-t border-rose-200/70">
-            <a href="https://www.google.com/maps/search/?api=1&query=Alipur+Karnataka" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2 rounded-lg bg-gradient-to-r from-saffron-deep to-amber-500 text-white text-xs font-semibold hover:opacity-95 transition-opacity">
+            <a href="https://www.google.com/maps/search/?api=1&query=Alipur+Gauribidanur+Karnataka" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2 rounded-lg bg-gradient-to-r from-saffron-deep to-amber-500 text-white text-xs font-semibold hover:opacity-95 transition-opacity">
               View Location
             </a>
-            <button type="button" data-copy="Alipur, Karnataka, India" class="copy-addr-btn px-3 py-2 rounded-lg border border-amber-300 text-xs font-semibold text-ink hover:bg-amber-50 transition-colors">
+            <button type="button" data-copy="Alipur, Gauribidanur Taluk, Chikkaballapur Dist., Karnataka" class="copy-addr-btn px-3 py-2 rounded-lg border border-amber-300 text-xs font-semibold text-ink hover:bg-amber-50 transition-colors">
               Copy
             </button>
           </div>
         </div>
 
-        <!-- Venue 2: Shukrana at Alipur -->
+        <!-- Venue 2: Shukrana at Holenarsipur -->
         <div class="royal-card rounded-2xl p-6 flex flex-col justify-between transition-transform hover:-translate-y-1">
           <div>
             <span class="inline-block px-2.5 py-0.5 rounded bg-pink-100 text-rosepetal-deep text-[11px] font-bold uppercase tracking-wider mb-3 border border-pink-300/60">
               Event 02 • Shukrana
             </span>
-            <h3 class="font-serif text-xl font-bold text-ink mb-1">Alipur, Karnataka</h3>
-            <p class="text-xs text-ink-muted mb-4">Mehfil-e-Shukrana Venue, Alipur, Karnataka</p>
+            <h3 class="font-serif text-xl font-bold text-ink mb-1">Holenarsipur, Karnataka</h3>
+            <p class="text-xs text-ink-muted mb-4">Mehfil-e-Shukrana Venue, Holenarsipur, Karnataka</p>
           </div>
           <div class="flex items-center gap-2 pt-3 border-t border-rose-200/70">
-            <a href="https://www.google.com/maps/search/?api=1&query=Alipur+Karnataka" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2 rounded-lg bg-gradient-to-r from-rosepetal to-pink-500 text-white text-xs font-semibold hover:opacity-95 transition-opacity">
+            <a href="https://www.google.com/maps/search/?api=1&query=Holenarsipur+Karnataka" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2 rounded-lg bg-gradient-to-r from-rosepetal to-pink-500 text-white text-xs font-semibold hover:opacity-95 transition-opacity">
               View Location
             </a>
-            <button type="button" data-copy="Alipur, Karnataka, India" class="copy-addr-btn px-3 py-2 rounded-lg border border-pink-300 text-xs font-semibold text-ink hover:bg-pink-50 transition-colors">
+            <button type="button" data-copy="Holenarsipur, Karnataka, India" class="copy-addr-btn px-3 py-2 rounded-lg border border-pink-300 text-xs font-semibold text-ink hover:bg-pink-50 transition-colors">
               Copy
             </button>
           </div>
         </div>
 
-        <!-- Venue 3: Marriage at Narsipura -->
+        <!-- Venue 3: Nikah at Zainabiya Shadi Mahal, Holenarsipur -->
         <div class="royal-card rounded-2xl p-6 flex flex-col justify-between ring-1 ring-rose-300 transition-transform hover:-translate-y-1">
           <div>
             <span class="inline-block px-2.5 py-0.5 rounded bg-gradient-to-r from-crimson to-rosepetal text-white text-[11px] font-bold uppercase tracking-wider mb-3">
               Event 03 • Nikah
             </span>
-            <h3 class="font-serif text-xl font-bold text-ink mb-1">Narsipura, Karnataka</h3>
-            <p class="text-xs text-ink-muted mb-4">Nikah-e-Mubarak Banquet Hall, Narsipura, Karnataka</p>
+            <h3 class="font-serif text-xl font-bold text-ink mb-1">Zainabiya Shadi Mahal</h3>
+            <p class="text-xs text-ink-muted mb-4">In Ashur Khana-E-Imam-E-Zamana (A.T.F), Basavanagudi Beedi, River Bank Road, Holenarsipur</p>
           </div>
           <div class="flex items-center gap-2 pt-3 border-t border-rose-200/70">
-            <a href="https://www.google.com/maps/search/?api=1&query=Narsipura+Karnataka" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2 rounded-lg bg-gradient-to-r from-crimson via-rosepetal to-saffron-deep text-white text-xs font-semibold hover:opacity-95 transition-opacity">
+            <a href="https://www.google.com/maps/search/?api=1&query=Zainabiya+Shadi+Mahal+Basavanagudi+Beedi+River+Bank+Road+Holenarsipur" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2 rounded-lg bg-gradient-to-r from-crimson via-rosepetal to-saffron-deep text-white text-xs font-semibold hover:opacity-95 transition-opacity">
               View Location
             </a>
-            <button type="button" data-copy="Narsipura, Karnataka, India" class="copy-addr-btn px-3 py-2 rounded-lg border border-rose-300 text-xs font-semibold text-ink hover:bg-rose-50 transition-colors">
+            <button type="button" data-copy="Zainabiya Shadi Mahal, In Ashur Khana-E-Imam-E-Zamana (A.T.F), Basavanagudi Beedi, River Bank Road, Holenarsipur" class="copy-addr-btn px-3 py-2 rounded-lg border border-rose-300 text-xs font-semibold text-ink hover:bg-rose-50 transition-colors">
               Copy
             </button>
           </div>
@@ -847,13 +852,13 @@
   <footer class="border-t border-rose-200 bg-gradient-to-b from-ivory-warm/90 via-rose-50/70 to-amber-50/70 py-14 px-4 text-center relative z-10">
     <div class="max-w-3xl mx-auto">
       <p class="font-display text-2xl sm:text-4xl font-bold festive-foil-text mb-2">
-        Mir Mashiyat Abbas &amp; Anushe Zainab
+        Mir Mashiyath Abbas &amp; Anushe Fathima
       </p>
       <p class="text-xs uppercase tracking-[0.24em] text-rosepetal font-semibold mb-6">
-        Alipur &amp; Narsipura • Karnataka, India
+        Alipur &amp; Holenarsipur • Karnataka, India
       </p>
       <p class="font-editorial italic text-lg sm:text-xl text-ink-muted max-w-lg mx-auto mb-6">
-        “Two souls with one shared thought — showered with rose petals, family warmth, and prayers. Thank you for being part of our forever.”
+        “Oh Allah Guide this marriage to best of understanding, happiness, prosperity and success.”
       </p>
       <div class="flex flex-wrap justify-center gap-5 text-xs font-semibold text-ink-muted mb-8">
         <a href="#home" class="hover:text-rosepetal transition-colors">Home</a>
@@ -864,7 +869,7 @@
         <a href="#venues" class="hover:text-rosepetal transition-colors">Venues</a>
       </div>
       <p class="text-[11px] text-ink-light">
-        Crafted with ♥ for the Families of Mir Sabith Raza &amp; Mir Abbas
+        Crafted with ♥ for the Families of Mir Sabith Raza &amp; Mir Sarwer Ali
       </p>
     </div>
   </footer>
@@ -880,7 +885,7 @@
 
       HALDI_DATE: "2027-01-15T11:00:00+05:30",
       SHUKRANA_DATE: "2027-01-16T19:30:00+05:30",
-      NIKAH_DATE: "2027-01-17T11:30:00+05:30"
+      NIKAH_DATE: "2027-01-17T11:00:00+05:30"
     };
 
     // Falling Rose Flowers & Petals Cascade
