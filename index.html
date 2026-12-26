@@ -251,26 +251,31 @@
       <a href="#invitation" class="hover:text-rosepetal transition-colors">Invitation</a>
       <span class="h-4 w-px bg-rose-300"></span>
       <button id="navAudioBtn" type="button" aria-label="Toggle wedding recitation audio" class="flex items-center gap-1.5 text-crimson hover:text-saffron-deep transition-colors font-semibold">
-        <span id="navAudioIcon">🔇</span>
-        <span class="hidden sm:inline" id="navAudioLabel">Sound</span>
+        <span id="navAudioIcon">🔊</span>
+        <span class="hidden sm:inline" id="navAudioLabel">Playing</span>
       </button>
     </nav>
   </header>
 
-  <!-- Floating Bottom-Right Sound Pill -->
+  <!-- Floating Bottom-Right Sound Pill + Stop Option -->
   <div class="fixed bottom-5 right-5 z-50 flex flex-col items-end gap-2">
     <div id="audioToast" class="hidden bg-ivory-card border border-rose-300 text-ink text-xs px-3.5 py-2 rounded-xl shadow-royal max-w-[240px] text-right">
       <p class="font-semibold text-crimson">Ali Kay Sath Hai Zahra Ki Shadi</p>
       <p class="text-[11px] text-ink-muted">Mir Hasan Mir • Playing 1:05 – 3:00</p>
     </div>
-    <button id="floatingSoundPill" type="button" class="glass-nav rounded-full px-4 py-2.5 flex items-center gap-2.5 text-xs font-semibold text-ink hover:border-rose-400 transition-all shadow-royal group">
-      <div id="eqVisualizer" class="flex items-end gap-0.5 h-3.5 w-3.5 justify-center">
-        <span class="bar-1 w-0.5 h-1 bg-saffron-deep rounded-full"></span>
-        <span class="bar-2 w-0.5 h-1 bg-rosepetal rounded-full"></span>
-        <span class="bar-3 w-0.5 h-1 bg-saffron-deep rounded-full"></span>
-      </div>
-      <span id="floatingSoundText">🔇 Tap for Sound</span>
-    </button>
+    <div class="flex items-center gap-2">
+      <button id="floatingSoundPill" type="button" class="glass-nav rounded-full px-4 py-2.5 flex items-center gap-2.5 text-xs font-semibold text-ink hover:border-rose-400 transition-all shadow-royal group">
+        <div id="eqVisualizer" class="flex items-end gap-0.5 h-3.5 w-3.5 justify-center">
+          <span class="bar-1 w-0.5 h-1 bg-saffron-deep rounded-full"></span>
+          <span class="bar-2 w-0.5 h-1 bg-rosepetal rounded-full"></span>
+          <span class="bar-3 w-0.5 h-1 bg-saffron-deep rounded-full"></span>
+        </div>
+        <span id="floatingSoundText">🔊 Playing Recitation</span>
+      </button>
+      <button id="stopSoundBtn" type="button" aria-label="Stop wedding recitation audio" class="glass-nav rounded-full px-3.5 py-2.5 text-xs font-semibold text-crimson hover:border-rose-400 transition-all shadow-royal">
+        ⏹ Stop
+      </button>
+    </div>
   </div>
 
   <!-- HERO SECTION -->
@@ -812,7 +817,7 @@
       NIKAH_DATE: "2027-01-17T11:00:00+05:30"
     };
 
-    // Delicate Small Falling Rose Petals Cascade (no big flowers)
+    // Delicate Small Falling Rose Petals Cascade
     (function initRosePetalCascade() {
       const canvas = document.getElementById("rosePetalCanvas");
       if (!canvas) return;
@@ -842,7 +847,7 @@
         return {
           x: Math.random() * width,
           y: startAtTop ? -20 - Math.random() * 120 : Math.random() * height,
-          size: 4 + Math.random() * 4, // Small delicate petals
+          size: 4 + Math.random() * 4,
           speedY: 0.6 + Math.random() * 1.1,
           speedX: (Math.random() - 0.5) * 0.55,
           swayAmp: 0.4 + Math.random() * 0.9,
@@ -914,9 +919,11 @@
     let isAudioPlaying = false;
     let playerReady = false;
     let hasUserUnlockedAudio = false;
+    let userStoppedAudio = false;
 
     const floatingSoundPill = document.getElementById("floatingSoundPill");
     const floatingSoundText = document.getElementById("floatingSoundText");
+    const stopSoundBtn = document.getElementById("stopSoundBtn");
     const navAudioBtn = document.getElementById("navAudioBtn");
     const navAudioIcon = document.getElementById("navAudioIcon");
     const navAudioLabel = document.getElementById("navAudioLabel");
@@ -945,7 +952,7 @@
         videoId: WEDDING_CONFIG.YOUTUBE_VIDEO_ID,
         playerVars: {
           autoplay: 1,
-          mute: 1,
+          mute: 0,
           controls: 0,
           disablekb: 1,
           fs: 0,
@@ -966,21 +973,36 @@
     function onPlayerReady(event) {
       playerReady = true;
       event.target.seekTo(WEDDING_CONFIG.AUDIO_START_SEC, true);
-      event.target.mute();
-      event.target.playVideo();
+      try {
+        event.target.unMute();
+        event.target.setVolume(85);
+        event.target.playVideo();
+      } catch (err) {
+        event.target.mute();
+        event.target.playVideo();
+      }
     }
 
     function onPlayerStateChange(event) {
-      if (event.data === YT.PlayerState.ENDED) {
+      if (event.data === YT.PlayerState.PLAYING && !userStoppedAudio) {
+        if (!ytPlayer.isMuted()) {
+          hasUserUnlockedAudio = true;
+          updateAudioUI(true);
+        } else {
+          updateAudioUI(false);
+        }
+      } else if (event.data === YT.PlayerState.PAUSED || event.data === YT.PlayerState.UNSTARTED) {
+        updateAudioUI(false);
+      } else if (event.data === YT.PlayerState.ENDED) {
         ytPlayer.seekTo(WEDDING_CONFIG.AUDIO_START_SEC, true);
-        if (hasUserUnlockedAudio && isAudioPlaying) {
+        if (!userStoppedAudio && isAudioPlaying) {
           ytPlayer.playVideo();
         }
       }
     }
 
     setInterval(() => {
-      if (!playerReady || !ytPlayer || typeof ytPlayer.getCurrentTime !== "function") return;
+      if (!playerReady || !ytPlayer || typeof ytPlayer.getCurrentTime !== "function" || userStoppedAudio) return;
       const currentSec = ytPlayer.getCurrentTime();
       if (currentSec >= WEDDING_CONFIG.AUDIO_END_SEC || currentSec < WEDDING_CONFIG.AUDIO_START_SEC - 1) {
         ytPlayer.seekTo(WEDDING_CONFIG.AUDIO_START_SEC, true);
@@ -992,6 +1014,7 @@
 
     function startUnmutedAudio() {
       if (!playerReady || !ytPlayer) return;
+      userStoppedAudio = false;
       hasUserUnlockedAudio = true;
       const cur = ytPlayer.getCurrentTime();
       if (cur < WEDDING_CONFIG.AUDIO_START_SEC || cur >= WEDDING_CONFIG.AUDIO_END_SEC) {
@@ -1006,6 +1029,15 @@
       setTimeout(() => {
         audioToast.classList.add("hidden");
       }, 4200);
+    }
+
+    function stopAudioPlayback() {
+      if (!playerReady || !ytPlayer) return;
+      userStoppedAudio = true;
+      ytPlayer.stopVideo();
+      ytPlayer.seekTo(WEDDING_CONFIG.AUDIO_START_SEC, true);
+      updateAudioUI(false);
+      audioToast.classList.add("hidden");
     }
 
     function toggleAudioPlayback() {
@@ -1023,13 +1055,18 @@
       toggleAudioPlayback();
     });
 
+    stopSoundBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      stopAudioPlayback();
+    });
+
     navAudioBtn.addEventListener("click", (e) => {
       e.stopPropagation();
       toggleAudioPlayback();
     });
 
     function handleFirstInteraction() {
-      if (!hasUserUnlockedAudio && playerReady) {
+      if (!userStoppedAudio && !hasUserUnlockedAudio && playerReady) {
         startUnmutedAudio();
       }
       document.removeEventListener("click", handleFirstInteraction);
